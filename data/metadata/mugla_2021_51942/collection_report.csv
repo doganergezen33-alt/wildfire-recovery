@@ -1,0 +1,6 @@
+window,inventoried,excluded,signal_ok,collection_status
+prefire,12,0,12,ready
+postfire_early,12,0,12,ready
+may_0,13,1,12,ready
+may_plus_2y,12,0,12,ready
+may_plus_4y,21,3,18,ready

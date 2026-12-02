@@ -1,0 +1,89 @@
+mugla_2021_51935 | EFFIS 51935 | earlier files match this perimeter: False
+02_data_collection_complete.ipynb, cell 4:33: UserWarning: FigureCanvasAgg is non-interactive, and thus cannot be shown
+            fire_id  ...                            geometry_path
+0  mugla_2021_51935  ...  data/raw/fires/mugla_2021_51935.geojson
+
+[1 rows x 10 columns]
+            fire_id          window       start end_exclusive    role
+0  mugla_2021_51935         prefire  2021-07-03    2021-08-02   input
+1  mugla_2021_51935  postfire_early  2021-08-09    2021-09-08   input
+2  mugla_2021_51935           may_0  2022-05-01    2022-06-01  target
+3  mugla_2021_51935     may_plus_2y  2024-05-01    2024-06-01  target
+4  mugla_2021_51935     may_plus_4y  2026-05-01    2026-06-01  target
+            detections
+acq_date              
+2021-08-02          20
+2021-08-03          20
+2021-08-04         211
+2021-08-05         484
+2021-08-06         130
+2021-08-07          16
+                scenes
+window                
+prefire              6
+postfire_early       6
+may_0                6
+may_plus_2y          6
+may_plus_4y         11
+1/35  may_0  20220504T084601_20220504T085251_T35SPB  signal_ok
+2/35  may_0  20220509T084559_20220509T085000_T35SPB  signal_ok
+3/35  may_0  20220514T084601_20220514T085525_T35SPB  signal_ok
+4/35  may_0  20220519T084559_20220519T084855_T35SPB  signal_ok
+5/35  may_0  20220524T084611_20220524T085528_T35SPB  signal_ok
+6/35  may_0  20220529T084559_20220529T085003_T35SPB  signal_ok
+7/35  may_plus_2y  20240503T084601_20240503T085810_T35SPB  signal_ok
+8/35  may_plus_2y  20240508T084559_20240508T084946_T35SPB  signal_ok
+9/35  may_plus_2y  20240513T084601_20240513T085520_T35SPB  signal_ok
+10/35  may_plus_2y  20240518T084559_20240518T084719_T35SPB  signal_ok
+11/35  may_plus_2y  20240523T084601_20240523T085733_T35SPB  signal_ok
+12/35  may_plus_2y  20240528T084559_20240528T084945_T35SPB  signal_ok
+13/35  may_plus_4y  20260503T084641_20260503T085511_T35SPB  signal_ok
+14/35  may_plus_4y  20260505T085431_20260505T085600_T35SPB  signal_ok
+15/35  may_plus_4y  20260508T084559_20260508T085456_T35SPB  signal_ok
+16/35  may_plus_4y  20260508T090411_20260508T090455_T35SPB  excluded
+17/35  may_plus_4y  20260513T084601_20260513T085409_T35SPB  signal_ok
+18/35  may_plus_4y  20260515T084731_20260515T085607_T35SPB  signal_ok
+19/35  may_plus_4y  20260518T084559_20260518T085531_T35SPB  signal_ok
+20/35  may_plus_4y  20260523T084601_20260523T085548_T35SPB  signal_ok
+21/35  may_plus_4y  20260525T085431_20260525T085601_T35SPB  signal_ok
+22/35  may_plus_4y  20260528T084549_20260528T085305_T35SPB  signal_ok
+23/35  may_plus_4y  20260531T085549_20260531T090552_T35SPB  excluded
+24/35  postfire_early  20210812T084559_20210812T085015_T35SPB  signal_ok
+25/35  postfire_early  20210817T084601_20210817T085325_T35SPB  signal_ok
+26/35  postfire_early  20210822T084559_20210822T085111_T35SPB  signal_ok
+27/35  postfire_early  20210827T084601_20210827T085244_T35SPB  signal_ok
+28/35  postfire_early  20210901T084559_20210901T084758_T35SPB  signal_ok
+29/35  postfire_early  20210906T084601_20210906T084805_T35SPB  signal_ok
+30/35  prefire  20210703T084559_20210703T085016_T35SPB  signal_ok
+31/35  prefire  20210708T084601_20210708T085325_T35SPB  signal_ok
+32/35  prefire  20210713T084559_20210713T085013_T35SPB  signal_ok
+33/35  prefire  20210718T084601_20210718T085326_T35SPB  signal_ok
+34/35  prefire  20210723T084559_20210723T085802_T35SPB  signal_ok
+35/35  prefire  20210728T084601_20210728T084602_T35SPB  signal_ok
+quality_status  excluded  signal_ok
+window                             
+prefire                0          6
+postfire_early         0          6
+may_0                  0          6
+may_plus_2y            0          6
+may_plus_4y            2          9
+                 temperature_2m_K  precipitation_m
+climate_cell_id                                   
+2083,527                      127              127
+2084,525                      127              127
+2084,526                      127              127
+2084,527                      127              127
+2085,526                      127              127
+2085,527                      127              127
+quality_status  inventoried  excluded  signal_ok collection_status
+window                                                            
+prefire                   6         0          6             ready
+postfire_early            6         0          6             ready
+may_0                     6         0          6             ready
+may_plus_2y               6         0          6             ready
+may_plus_4y              11         2          9             ready
+ERA5-Land days: 127 | native cells: 6
+                  missing_measurements
+temperature_2m_K                     0
+precipitation_m                      0
+Preprocessing reads /home/theduck/Desktop/wildfire_mugla_multi/data/metadata/mugla_2021_51935/scenes_quality.csv

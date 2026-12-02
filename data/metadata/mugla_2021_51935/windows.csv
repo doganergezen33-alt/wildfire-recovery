@@ -1,0 +1,6 @@
+fire_id,window,start,end_exclusive,role
+mugla_2021_51935,prefire,2021-07-03,2021-08-02,input
+mugla_2021_51935,postfire_early,2021-08-09,2021-09-08,input
+mugla_2021_51935,may_0,2022-05-01,2022-06-01,target
+mugla_2021_51935,may_plus_2y,2024-05-01,2024-06-01,target
+mugla_2021_51935,may_plus_4y,2026-05-01,2026-06-01,target

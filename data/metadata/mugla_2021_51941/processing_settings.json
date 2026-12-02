@@ -1,0 +1,23 @@
+{
+  "fire_id": "mugla_2021_51941",
+  "effis_id": 51941,
+  "crs": "EPSG:32635",
+  "analysis_pixel_m": 20,
+  "cell_m": 1000,
+  "scl_rejected": [
+    0,
+    1,
+    3,
+    8,
+    9,
+    10
+  ],
+  "mask_resampling": "nearest",
+  "reflectance_resampling": "average",
+  "reflectance_scale": 0.0001,
+  "temporal_operator": "median over UTC dates of same-day per-pixel median",
+  "target_operator": "valid-pixel mean of window NDVI median inside the EFFIS-clipped cell",
+  "missing_target": "NaN",
+  "climate_source": "ECMWF/ERA5_LAND/DAILY_AGGR",
+  "image_source": "COPERNICUS/S2_SR_HARMONIZED"
+}

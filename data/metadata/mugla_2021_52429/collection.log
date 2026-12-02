@@ -1,0 +1,133 @@
+mugla_2021_52429 | EFFIS 52429 | earlier files match this perimeter: False
+02_data_collection_complete.ipynb, cell 4:33: UserWarning: FigureCanvasAgg is non-interactive, and thus cannot be shown
+            fire_id  ...                            geometry_path
+0  mugla_2021_52429  ...  data/raw/fires/mugla_2021_52429.geojson
+
+[1 rows x 10 columns]
+            fire_id          window       start end_exclusive    role
+0  mugla_2021_52429         prefire  2021-06-29    2021-07-29   input
+1  mugla_2021_52429  postfire_early  2021-08-13    2021-09-12   input
+2  mugla_2021_52429           may_0  2022-05-01    2022-06-01  target
+3  mugla_2021_52429     may_plus_2y  2024-05-01    2024-06-01  target
+4  mugla_2021_52429     may_plus_4y  2026-05-01    2026-06-01  target
+            detections
+acq_date              
+2021-07-29           2
+2021-07-30          11
+2021-07-31          47
+2021-08-01          32
+2021-08-02          48
+2021-08-03          39
+2021-08-04          46
+2021-08-05          67
+2021-08-06         152
+2021-08-07          63
+2021-08-08          22
+2021-08-09           5
+2021-08-10          24
+2021-08-11          10
+2021-08-12           2
+                scenes
+window                
+prefire             12
+postfire_early      14
+may_0               12
+may_plus_2y         14
+may_plus_4y         18
+1/70  may_0  20220504T084601_20220504T085251_T35SPA  signal_ok
+2/70  may_0  20220504T084601_20220504T085251_T35SPB  signal_ok
+3/70  may_0  20220509T084559_20220509T085000_T35SPA  signal_ok
+4/70  may_0  20220509T084559_20220509T085000_T35SPB  signal_ok
+5/70  may_0  20220514T084601_20220514T085525_T35SPA  signal_ok
+6/70  may_0  20220514T084601_20220514T085525_T35SPB  signal_ok
+7/70  may_0  20220519T084559_20220519T084855_T35SPA  signal_ok
+8/70  may_0  20220519T084559_20220519T084855_T35SPB  signal_ok
+9/70  may_0  20220524T084611_20220524T085528_T35SPA  signal_ok
+10/70  may_0  20220524T084611_20220524T085528_T35SPB  signal_ok
+11/70  may_0  20220529T084559_20220529T085003_T35SPA  signal_ok
+12/70  may_0  20220529T084559_20220529T085003_T35SPB  signal_ok
+13/70  may_plus_2y  20240503T084601_20240503T085810_T35SPA  signal_ok
+14/70  may_plus_2y  20240503T084601_20240503T085810_T35SPB  signal_ok
+15/70  may_plus_2y  20240508T084559_20240508T084946_T35SPA  signal_ok
+16/70  may_plus_2y  20240508T084559_20240508T084946_T35SPB  signal_ok
+17/70  may_plus_2y  20240513T084601_20240513T085520_T35SPA  signal_ok
+18/70  may_plus_2y  20240513T084601_20240513T085520_T35SPB  signal_ok
+19/70  may_plus_2y  20240518T084559_20240518T084719_T35SPA  signal_ok
+20/70  may_plus_2y  20240518T084559_20240518T084719_T35SPB  signal_ok
+21/70  may_plus_2y  20240518T084559_20240518T085957_T35SPA  signal_ok
+22/70  may_plus_2y  20240518T084559_20240518T085957_T35SPB  signal_ok
+23/70  may_plus_2y  20240523T084601_20240523T085733_T35SPA  signal_ok
+24/70  may_plus_2y  20240523T084601_20240523T085733_T35SPB  signal_ok
+25/70  may_plus_2y  20240528T084559_20240528T084945_T35SPA  signal_ok
+26/70  may_plus_2y  20240528T084559_20240528T084945_T35SPB  signal_ok
+27/70  may_plus_4y  20260503T084641_20260503T085511_T35SPA  signal_ok
+28/70  may_plus_4y  20260503T084641_20260503T085511_T35SPB  signal_ok
+29/70  may_plus_4y  20260505T085431_20260505T085600_T35SPA  signal_ok
+30/70  may_plus_4y  20260505T085431_20260505T085600_T35SPB  signal_ok
+31/70  may_plus_4y  20260508T084559_20260508T085456_T35SPA  signal_ok
+32/70  may_plus_4y  20260508T084559_20260508T085456_T35SPB  signal_ok
+33/70  may_plus_4y  20260513T084601_20260513T085409_T35SPA  signal_ok
+34/70  may_plus_4y  20260513T084601_20260513T085409_T35SPB  signal_ok
+35/70  may_plus_4y  20260515T084731_20260515T085607_T35SPA  signal_ok
+36/70  may_plus_4y  20260515T084731_20260515T085607_T35SPB  signal_ok
+37/70  may_plus_4y  20260518T084559_20260518T085531_T35SPA  signal_ok
+38/70  may_plus_4y  20260518T084559_20260518T085531_T35SPB  signal_ok
+39/70  may_plus_4y  20260523T084601_20260523T085548_T35SPA  signal_ok
+40/70  may_plus_4y  20260523T084601_20260523T085548_T35SPB  signal_ok
+41/70  may_plus_4y  20260525T085431_20260525T085601_T35SPA  signal_ok
+42/70  may_plus_4y  20260525T085431_20260525T085601_T35SPB  signal_ok
+43/70  may_plus_4y  20260528T084549_20260528T085305_T35SPA  signal_ok
+44/70  may_plus_4y  20260528T084549_20260528T085305_T35SPB  signal_ok
+45/70  postfire_early  20210817T084601_20210817T085325_T35SPA  signal_ok
+46/70  postfire_early  20210817T084601_20210817T085325_T35SPB  signal_ok
+47/70  postfire_early  20210822T084559_20210822T085111_T35SPA  signal_ok
+48/70  postfire_early  20210822T084559_20210822T085111_T35SPB  signal_ok
+49/70  postfire_early  20210827T084601_20210827T085244_T35SPA  signal_ok
+50/70  postfire_early  20210827T084601_20210827T085244_T35SPB  signal_ok
+51/70  postfire_early  20210827T084601_20210827T090001_T35SPA  signal_ok
+52/70  postfire_early  20210827T084601_20210827T090001_T35SPB  signal_ok
+53/70  postfire_early  20210901T084559_20210901T084758_T35SPA  signal_ok
+54/70  postfire_early  20210901T084559_20210901T084758_T35SPB  signal_ok
+55/70  postfire_early  20210906T084601_20210906T084805_T35SPA  signal_ok
+56/70  postfire_early  20210906T084601_20210906T084805_T35SPB  signal_ok
+57/70  postfire_early  20210911T084559_20210911T085824_T35SPA  signal_ok
+58/70  postfire_early  20210911T084559_20210911T085824_T35SPB  signal_ok
+59/70  prefire  20210703T084559_20210703T085016_T35SPA  signal_ok
+60/70  prefire  20210703T084559_20210703T085016_T35SPB  signal_ok
+61/70  prefire  20210708T084601_20210708T085325_T35SPA  signal_ok
+62/70  prefire  20210708T084601_20210708T085325_T35SPB  signal_ok
+63/70  prefire  20210713T084559_20210713T085013_T35SPA  signal_ok
+64/70  prefire  20210713T084559_20210713T085013_T35SPB  signal_ok
+65/70  prefire  20210718T084601_20210718T085326_T35SPA  signal_ok
+66/70  prefire  20210718T084601_20210718T085326_T35SPB  signal_ok
+67/70  prefire  20210723T084559_20210723T085802_T35SPA  signal_ok
+68/70  prefire  20210723T084559_20210723T085802_T35SPB  signal_ok
+69/70  prefire  20210728T084601_20210728T084602_T35SPA  signal_ok
+70/70  prefire  20210728T084601_20210728T084602_T35SPB  signal_ok
+quality_status  signal_ok
+window                   
+prefire                12
+postfire_early         14
+may_0                  12
+may_plus_2y            14
+may_plus_4y            18
+                 temperature_2m_K  precipitation_m
+climate_cell_id                                   
+c2087_r530                    135              135
+c2088_r529                    135              135
+c2088_r530                    135              135
+c2088_r531                    135              135
+c2089_r529                    135              135
+c2089_r530                    135              135
+quality_status  inventoried  signal_ok collection_status
+window                                                  
+prefire                  12         12             ready
+postfire_early           14         14             ready
+may_0                    12         12             ready
+may_plus_2y              14         14             ready
+may_plus_4y              18         18             ready
+ERA5-Land days: 135 | native cells: 6
+                  missing_measurements
+temperature_2m_K                     0
+precipitation_m                      0
+Preprocessing reads /home/theduck/Desktop/wildfire_mugla_multi/data/metadata/mugla_2021_52429/scenes_quality.csv

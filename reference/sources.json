@@ -1,0 +1,13 @@
+{
+  "effis_file": "effis_layer.zip",
+  "effis_sha256": "702e7836e33d53a4132d393947739205d65fe47666609aedd15916b008453498",
+  "effis_credit": "European Union, JRC / Copernicus Emergency Management Service, EFFIS. Packaged shapefile contains TR records with ignition in 2021, extracted from the original archive.",
+  "effis_license": "https://forest-fire.emergency.copernicus.eu/about-effis/data-license",
+  "district_source": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/TUR/ADM2/geoBoundaries-TUR-ADM2_simplified.geojson",
+  "district_year": "2021",
+  "district_license": "Open Data Commons Open Database License 1.0",
+  "district_credit": "geoBoundaries gbOpen, OpenStreetMap contributors / OSM Boundaries. Marmaris district selected from the 2021 TUR ADM2 layer. ODbL 1.0.",
+  "firms_source": "https://firms.modaps.eosdis.nasa.gov/data/country/viirs-snpp/2021/viirs-snpp_2021_Turkey.csv",
+  "firms_credit": "NASA LANCE FIRMS, VIIRS Suomi NPP standard country archive. FIRMS observations are supporting evidence.",
+  "firms_sha256": "d1be993e078585345bd44f175b0d6a72df9e4cbb0b0b439673677024136fc182"
+}

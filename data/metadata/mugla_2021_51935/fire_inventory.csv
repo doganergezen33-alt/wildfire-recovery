@@ -1,0 +1,2 @@
+fire_id,effis_id,source_dataset,area_ha_effis,start,end_effis,date_source,prediction_cutoff,marmaris_district_fraction,geometry_path
+mugla_2021_51935,51935,modis.ba.poly.shp,15322.0,2021-08-02,2021-08-08,EFFIS FIREDATE / FINALDATE,2021-09-07,0.0,data/raw/fires/mugla_2021_51935.geojson

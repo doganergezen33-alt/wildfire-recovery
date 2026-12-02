@@ -1,0 +1,122 @@
+mugla_2021_51942 EPSG:32635 (850, 800) | EFFIS pixels in the 20 m grid: 288553
+quality_status  excluded  signal_ok
+window                             
+prefire                0         12
+postfire_early         0         12
+may_0                  1         12
+may_plus_2y            0         12
+may_plus_4y            3         18
+1/66  may_0  20220504T084601_20220504T085251_T35SNA
+2/66  may_0  20220504T084601_20220504T085251_T35SPA
+3/66  may_0  20220509T084559_20220509T085000_T35SNA
+4/66  may_0  20220509T084559_20220509T085000_T35SPA
+5/66  may_0  20220514T084601_20220514T085525_T35SNA
+6/66  may_0  20220514T084601_20220514T085525_T35SPA
+7/66  may_0  20220519T084559_20220519T084855_T35SNA
+8/66  may_0  20220519T084559_20220519T084855_T35SPA
+9/66  may_0  20220524T084611_20220524T085528_T35SNA
+10/66  may_0  20220524T084611_20220524T085528_T35SPA
+11/66  may_0  20220529T084559_20220529T085003_T35SNA
+12/66  may_0  20220529T084559_20220529T085003_T35SPA
+13/66  may_plus_2y  20240503T084601_20240503T085810_T35SNA
+14/66  may_plus_2y  20240503T084601_20240503T085810_T35SPA
+15/66  may_plus_2y  20240508T084559_20240508T084946_T35SNA
+16/66  may_plus_2y  20240508T084559_20240508T084946_T35SPA
+17/66  may_plus_2y  20240513T084601_20240513T085520_T35SNA
+18/66  may_plus_2y  20240513T084601_20240513T085520_T35SPA
+19/66  may_plus_2y  20240518T084559_20240518T085957_T35SNA
+20/66  may_plus_2y  20240518T084559_20240518T085957_T35SPA
+21/66  may_plus_2y  20240523T084601_20240523T085733_T35SNA
+22/66  may_plus_2y  20240523T084601_20240523T085733_T35SPA
+23/66  may_plus_2y  20240528T084559_20240528T084945_T35SNA
+24/66  may_plus_2y  20240528T084559_20240528T084945_T35SPA
+25/66  may_plus_4y  20260503T084641_20260503T085511_T35SNA
+26/66  may_plus_4y  20260503T084641_20260503T085511_T35SPA
+27/66  may_plus_4y  20260505T085431_20260505T085600_T35SNA
+28/66  may_plus_4y  20260505T085431_20260505T085600_T35SPA
+29/66  may_plus_4y  20260508T084559_20260508T085456_T35SNA
+30/66  may_plus_4y  20260508T084559_20260508T085456_T35SPA
+31/66  may_plus_4y  20260513T084601_20260513T085409_T35SNA
+32/66  may_plus_4y  20260513T084601_20260513T085409_T35SPA
+33/66  may_plus_4y  20260515T084731_20260515T085607_T35SNA
+34/66  may_plus_4y  20260515T084731_20260515T085607_T35SPA
+35/66  may_plus_4y  20260518T084559_20260518T085531_T35SNA
+36/66  may_plus_4y  20260518T084559_20260518T085531_T35SPA
+37/66  may_plus_4y  20260523T084601_20260523T085548_T35SNA
+38/66  may_plus_4y  20260523T084601_20260523T085548_T35SPA
+39/66  may_plus_4y  20260525T085431_20260525T085601_T35SNA
+40/66  may_plus_4y  20260525T085431_20260525T085601_T35SPA
+41/66  may_plus_4y  20260528T084549_20260528T085305_T35SNA
+42/66  may_plus_4y  20260528T084549_20260528T085305_T35SPA
+43/66  postfire_early  20210807T084601_20210807T085325_T35SNA
+44/66  postfire_early  20210807T084601_20210807T085325_T35SPA
+45/66  postfire_early  20210812T084559_20210812T085015_T35SNA
+46/66  postfire_early  20210812T084559_20210812T085015_T35SPA
+47/66  postfire_early  20210817T084601_20210817T085325_T35SNA
+48/66  postfire_early  20210817T084601_20210817T085325_T35SPA
+49/66  postfire_early  20210822T084559_20210822T085111_T35SNA
+50/66  postfire_early  20210822T084559_20210822T085111_T35SPA
+51/66  postfire_early  20210827T084601_20210827T090001_T35SNA
+52/66  postfire_early  20210827T084601_20210827T090001_T35SPA
+53/66  postfire_early  20210901T084559_20210901T084758_T35SNA
+54/66  postfire_early  20210901T084559_20210901T084758_T35SPA
+55/66  prefire  20210703T084559_20210703T085016_T35SNA
+56/66  prefire  20210703T084559_20210703T085016_T35SPA
+57/66  prefire  20210708T084601_20210708T085325_T35SNA
+58/66  prefire  20210708T084601_20210708T085325_T35SPA
+59/66  prefire  20210713T084559_20210713T085013_T35SNA
+60/66  prefire  20210713T084559_20210713T085013_T35SPA
+61/66  prefire  20210718T084601_20210718T085326_T35SNA
+62/66  prefire  20210718T084601_20210718T085326_T35SPA
+63/66  prefire  20210723T084559_20210723T085802_T35SNA
+64/66  prefire  20210723T084559_20210723T085802_T35SPA
+65/66  prefire  20210728T084601_20210728T084602_T35SNA
+66/66  prefire  20210728T084601_20210728T084602_T35SPA
+  window  ... nbr_valid_common_px
+0  may_0  ...              243158
+1  may_0  ...              288553
+2  may_0  ...              242676
+3  may_0  ...              288048
+4  may_0  ...              243148
+
+[5 rows x 10 columns]
+           window  inventoried  ...  distinct_utc_days  ndvi_coverage_pct
+0         prefire           12  ...                  6              100.0
+1  postfire_early           12  ...                  6              100.0
+2           may_0           13  ...                  6              100.0
+3     may_plus_2y           12  ...                  6              100.0
+4     may_plus_4y           21  ...                  9              100.0
+
+[5 rows x 5 columns]
+03_data_preprocessing_complete.ipynb, cell 11:26: UserWarning: FigureCanvasAgg is non-interactive, and thus cannot be shown
+                 days  ...  negative_precip_days
+climate_cell_id        ...                      
+c2081_r532        128  ...                     0
+c2081_r533        128  ...                     0
+c2082_r532        128  ...                     0
+c2082_r533        128  ...                     0
+c2083_r532        128  ...                     0
+c2083_r533        128  ...                     0
+
+[6 rows x 4 columns]
+            fire_id  ...  target_ndvi_may_plus_4y_coverage
+0  mugla_2021_51942  ...                               1.0
+1  mugla_2021_51942  ...                               1.0
+2  mugla_2021_51942  ...                               1.0
+3  mugla_2021_51942  ...                               1.0
+4  mugla_2021_51942  ...                               1.0
+
+[5 rows x 13 columns]
+172 clipped cells | /home/theduck/Desktop/wildfire_mugla_multi/data/processed/tables/mugla_2021_51942
+            fire_id  effis_id  ... rain_mm_after_30d  prediction_cutoff
+0  mugla_2021_51942     51942  ...          0.038701         2021-09-04
+1  mugla_2021_51942     51942  ...          0.038701         2021-09-04
+2  mugla_2021_51942     51942  ...          0.038701         2021-09-04
+3  mugla_2021_51942     51942  ...          0.038701         2021-09-04
+4  mugla_2021_51942     51942  ...          0.038701         2021-09-04
+
+[5 rows x 34 columns]
+target_ndvi_may_0          171
+target_ndvi_may_plus_2y    171
+target_ndvi_may_plus_4y    171
+Name: cells_with_label, dtype: int64
