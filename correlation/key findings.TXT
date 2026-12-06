@@ -1,0 +1,57 @@
+Environmental Correlation Analysis – Key Findings
+
+The Pearson correlation analysis revealed several important relationships:
+
+Pre-fire NDVI and NBR showed a strong positive correlation (r = 0.93).
+
+Early post-fire NDVI and NBR also showed a strong positive correlation (r = 0.95).
+
+Fire severity indicators, dNBR and NDVI drop, were strongly correlated (r = 0.93).
+
+Post-fire vegetation indices were negatively correlated with fire severity indicators.
+
+Weather variables showed strong correlations across different time windows, particularly rainfall measurements (r = 0.95) and temperature measurements (r = 0.91).
+
+Spatial area characteristics generally showed weaker relationships with vegetation and fire severity indicators.
+
+These findings suggest that some environmental features contain overlapping information. This should be considered during subsequent feature analysis and model development.
+
+Note: Correlation indicates linear association, not causation.
+
+Key takeaway for DATA QUALITY features
+
+A large portion of our data quality variables are redundant or consist of constant values. Therefore, it may be unnecessary to include all of them individually during the modeling phase.
+
+In contrast, `target_ndvi_may_0_coverage` behaves differently from the others and stands out as a more meaningful variable capable of representing variations in data quality.
+
+Key takeaways from TARGET RELEATIONSHIPS
+
+Initial conditions matter: The state of vegetation immediately following a fire is correlated with NDVI values ​​in subsequent years.
+
+
+
+Long-term NDVI values ​​show a high degree of co-movement; this is evidenced by a 0.92 correlation between NDVI values ​​recorded 2 years and 4 years post-fire.
+
+
+
+The relationship with the initial NDVI weakens over time: the decline from 0.73 to 0.60 suggests that, in the long term, initial conditions alone are not sufficient to fully explain the outcomes.
+
+FINAL TAKEAWAYS
+
+Early-stage post-fire NDVI values ​​show a strong correlation with the initial target NDVI.
+
+
+
+Pre-fire vegetation indicators exhibit a moderate correlation with NDVI values ​​recorded 2 and 4 years post-fire.
+
+
+
+There is a very weak linear relationship between fire severity indicators and long-term NDVI.
+
+
+
+Significant correlations exist between weather conditions and long-term NDVI.
+
+
+
+NDVI values ​​at 2 and 4 years post-fire are very strongly correlated with each other (0.92).

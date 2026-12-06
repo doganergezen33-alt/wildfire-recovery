@@ -1,0 +1,10 @@
+1. All 64 embedding features exhibit variability.
+2. The means of the features differ from one another and are generally close to zero.
+3. The standard deviations of the features vary; some show greater variability across observations.
+4. Some embedding features display a right-skewed or left-skewed distribution.
+5. We do not yet have sufficient grounds to discard any of the embedding features.
+The most significant conclusion: The embedding features behave differently from one another in statistical terms. Now, we need to examine the extent to which they are correlated with each other.
+
+
+
+
