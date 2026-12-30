@@ -1,0 +1,421 @@
+feature_set,lofo_fold,held_out_fire,feature,vif
+selected (Experiment A),1,mugla_2021_51935,fraction_inside,1.167194789353943
+selected (Experiment A),1,mugla_2021_51935,prefire_ndvi,14.943364964561683
+selected (Experiment A),1,mugla_2021_51935,prefire_nbr,10.614568252218966
+selected (Experiment A),1,mugla_2021_51935,postfire_early_ndvi,9.220039803061741
+selected (Experiment A),1,mugla_2021_51935,dnbr,10.228774621933573
+selected (Experiment A),1,mugla_2021_51935,rain_mm_before_90d,3.1566316057803836
+selected (Experiment A),1,mugla_2021_51935,temp_C_before_90d,1.8655141630597771
+selected (Experiment A),1,mugla_2021_51935,rain_mm_after_30d,2.863943886983797
+selected (Experiment A),2,mugla_2021_51941,fraction_inside,1.2018244308960515
+selected (Experiment A),2,mugla_2021_51941,prefire_ndvi,14.21279201675411
+selected (Experiment A),2,mugla_2021_51941,prefire_nbr,10.332639850672752
+selected (Experiment A),2,mugla_2021_51941,postfire_early_ndvi,9.429950999747069
+selected (Experiment A),2,mugla_2021_51941,dnbr,10.184442706995053
+selected (Experiment A),2,mugla_2021_51941,rain_mm_before_90d,1.8358189026560658
+selected (Experiment A),2,mugla_2021_51941,temp_C_before_90d,1.875578220955104
+selected (Experiment A),2,mugla_2021_51941,rain_mm_after_30d,1.7374948570720565
+selected (Experiment A),3,mugla_2021_51942,fraction_inside,1.177549056821442
+selected (Experiment A),3,mugla_2021_51942,prefire_ndvi,17.50894475925288
+selected (Experiment A),3,mugla_2021_51942,prefire_nbr,10.172656994580237
+selected (Experiment A),3,mugla_2021_51942,postfire_early_ndvi,11.389001481670057
+selected (Experiment A),3,mugla_2021_51942,dnbr,13.015001728951859
+selected (Experiment A),3,mugla_2021_51942,rain_mm_before_90d,1.9607337560169942
+selected (Experiment A),3,mugla_2021_51942,temp_C_before_90d,1.839577033295539
+selected (Experiment A),3,mugla_2021_51942,rain_mm_after_30d,1.6581251897385563
+selected (Experiment A),4,mugla_2021_52429,fraction_inside,1.190905723739491
+selected (Experiment A),4,mugla_2021_52429,prefire_ndvi,14.2593705914148
+selected (Experiment A),4,mugla_2021_52429,prefire_nbr,10.429179126751759
+selected (Experiment A),4,mugla_2021_52429,postfire_early_ndvi,9.451779307131808
+selected (Experiment A),4,mugla_2021_52429,dnbr,10.823210566444168
+selected (Experiment A),4,mugla_2021_52429,rain_mm_before_90d,2.2120424697384578
+selected (Experiment A),4,mugla_2021_52429,temp_C_before_90d,1.980393924270402
+selected (Experiment A),4,mugla_2021_52429,rain_mm_after_30d,2.0200800572482955
+selected (Experiment A),5,turkey_2021_50667,fraction_inside,1.1830493090489234
+selected (Experiment A),5,turkey_2021_50667,prefire_ndvi,14.623142743412387
+selected (Experiment A),5,turkey_2021_50667,prefire_nbr,10.383019481718815
+selected (Experiment A),5,turkey_2021_50667,postfire_early_ndvi,9.956901557149262
+selected (Experiment A),5,turkey_2021_50667,dnbr,11.248123391494294
+selected (Experiment A),5,turkey_2021_50667,rain_mm_before_90d,2.110287715926525
+selected (Experiment A),5,turkey_2021_50667,temp_C_before_90d,1.8824435542339961
+selected (Experiment A),5,turkey_2021_50667,rain_mm_after_30d,1.8576187127793935
+selected (Experiment A),6,turkey_2021_51232,fraction_inside,1.1819559036750604
+selected (Experiment A),6,turkey_2021_51232,prefire_ndvi,13.886602282602297
+selected (Experiment A),6,turkey_2021_51232,prefire_nbr,9.905932105356635
+selected (Experiment A),6,turkey_2021_51232,postfire_early_ndvi,9.896932973243166
+selected (Experiment A),6,turkey_2021_51232,dnbr,11.109215564872692
+selected (Experiment A),6,turkey_2021_51232,rain_mm_before_90d,1.9731353645342071
+selected (Experiment A),6,turkey_2021_51232,temp_C_before_90d,1.8259623813725012
+selected (Experiment A),6,turkey_2021_51232,rain_mm_after_30d,1.8234742272926154
+selected (Experiment A),7,turkey_2021_51240,fraction_inside,1.1763954258443283
+selected (Experiment A),7,turkey_2021_51240,prefire_ndvi,14.02750409387954
+selected (Experiment A),7,turkey_2021_51240,prefire_nbr,10.33259320196272
+selected (Experiment A),7,turkey_2021_51240,postfire_early_ndvi,9.883665019030786
+selected (Experiment A),7,turkey_2021_51240,dnbr,11.203237206190794
+selected (Experiment A),7,turkey_2021_51240,rain_mm_before_90d,2.0439729895938563
+selected (Experiment A),7,turkey_2021_51240,temp_C_before_90d,1.7865766509788463
+selected (Experiment A),7,turkey_2021_51240,rain_mm_after_30d,1.7644514093209973
+selected (Experiment A),8,turkey_2021_51485,fraction_inside,1.1777638632224174
+selected (Experiment A),8,turkey_2021_51485,prefire_ndvi,14.53999414137485
+selected (Experiment A),8,turkey_2021_51485,prefire_nbr,9.977226568532396
+selected (Experiment A),8,turkey_2021_51485,postfire_early_ndvi,10.177969034166493
+selected (Experiment A),8,turkey_2021_51485,dnbr,11.589555204968248
+selected (Experiment A),8,turkey_2021_51485,rain_mm_before_90d,1.9725899684744763
+selected (Experiment A),8,turkey_2021_51485,temp_C_before_90d,1.8195836411901158
+selected (Experiment A),8,turkey_2021_51485,rain_mm_after_30d,1.8258378925734948
+selected (Experiment A),9,turkey_2021_51503,fraction_inside,1.174329721227947
+selected (Experiment A),9,turkey_2021_51503,prefire_ndvi,13.901947923936527
+selected (Experiment A),9,turkey_2021_51503,prefire_nbr,9.980708445339715
+selected (Experiment A),9,turkey_2021_51503,postfire_early_ndvi,9.752012675649091
+selected (Experiment A),9,turkey_2021_51503,dnbr,11.079889857727817
+selected (Experiment A),9,turkey_2021_51503,rain_mm_before_90d,1.9169349220357024
+selected (Experiment A),9,turkey_2021_51503,temp_C_before_90d,1.7729764236132184
+selected (Experiment A),9,turkey_2021_51503,rain_mm_after_30d,1.5898447014277843
+selected (Experiment A),10,turkey_2021_51509,fraction_inside,1.1706397939952358
+selected (Experiment A),10,turkey_2021_51509,prefire_ndvi,14.424065374420165
+selected (Experiment A),10,turkey_2021_51509,prefire_nbr,10.268967106419582
+selected (Experiment A),10,turkey_2021_51509,postfire_early_ndvi,9.702703694111994
+selected (Experiment A),10,turkey_2021_51509,dnbr,10.960839316310066
+selected (Experiment A),10,turkey_2021_51509,rain_mm_before_90d,1.787980551158035
+selected (Experiment A),10,turkey_2021_51509,temp_C_before_90d,1.792872203384927
+selected (Experiment A),10,turkey_2021_51509,rain_mm_after_30d,1.7294737783389835
+selected (Experiment A),11,turkey_2021_51519,fraction_inside,1.1900858189883692
+selected (Experiment A),11,turkey_2021_51519,prefire_ndvi,14.185796442760145
+selected (Experiment A),11,turkey_2021_51519,prefire_nbr,10.158852217321929
+selected (Experiment A),11,turkey_2021_51519,postfire_early_ndvi,9.778562286281193
+selected (Experiment A),11,turkey_2021_51519,dnbr,10.957918181578364
+selected (Experiment A),11,turkey_2021_51519,rain_mm_before_90d,1.9481505191998543
+selected (Experiment A),11,turkey_2021_51519,temp_C_before_90d,1.8014551790194417
+selected (Experiment A),11,turkey_2021_51519,rain_mm_after_30d,1.6447502063210517
+selected (Experiment A),12,turkey_2021_51797,fraction_inside,1.1892448896797616
+selected (Experiment A),12,turkey_2021_51797,prefire_ndvi,13.753019134837864
+selected (Experiment A),12,turkey_2021_51797,prefire_nbr,9.893475650033395
+selected (Experiment A),12,turkey_2021_51797,postfire_early_ndvi,8.739660396566501
+selected (Experiment A),12,turkey_2021_51797,dnbr,10.763405972308322
+selected (Experiment A),12,turkey_2021_51797,rain_mm_before_90d,2.217185375981866
+selected (Experiment A),12,turkey_2021_51797,temp_C_before_90d,1.9810419258362935
+selected (Experiment A),12,turkey_2021_51797,rain_mm_after_30d,2.1668810666030263
+selected (Experiment A),13,turkey_2021_51931,fraction_inside,1.1777323516465945
+selected (Experiment A),13,turkey_2021_51931,prefire_ndvi,13.16471988898031
+selected (Experiment A),13,turkey_2021_51931,prefire_nbr,10.000770101878985
+selected (Experiment A),13,turkey_2021_51931,postfire_early_ndvi,12.352530677472384
+selected (Experiment A),13,turkey_2021_51931,dnbr,12.935240275907594
+selected (Experiment A),13,turkey_2021_51931,rain_mm_before_90d,2.2635699081948037
+selected (Experiment A),13,turkey_2021_51931,temp_C_before_90d,1.6471820049205266
+selected (Experiment A),13,turkey_2021_51931,rain_mm_after_30d,2.092952583025541
+selected (Experiment A),14,turkey_2021_51979,fraction_inside,1.1806619517342345
+selected (Experiment A),14,turkey_2021_51979,prefire_ndvi,14.605953099012877
+selected (Experiment A),14,turkey_2021_51979,prefire_nbr,10.891640559779983
+selected (Experiment A),14,turkey_2021_51979,postfire_early_ndvi,9.788005684283426
+selected (Experiment A),14,turkey_2021_51979,dnbr,11.099577436453984
+selected (Experiment A),14,turkey_2021_51979,rain_mm_before_90d,2.0351211656738335
+selected (Experiment A),14,turkey_2021_51979,temp_C_before_90d,1.818501411354711
+selected (Experiment A),14,turkey_2021_51979,rain_mm_after_30d,1.8517724670398528
+selected (Experiment A),15,turkey_2021_52221,fraction_inside,1.1793269361537844
+selected (Experiment A),15,turkey_2021_52221,prefire_ndvi,14.384046866679071
+selected (Experiment A),15,turkey_2021_52221,prefire_nbr,10.367452212711227
+selected (Experiment A),15,turkey_2021_52221,postfire_early_ndvi,9.694276804973745
+selected (Experiment A),15,turkey_2021_52221,dnbr,11.07817337331987
+selected (Experiment A),15,turkey_2021_52221,rain_mm_before_90d,2.05846346743237
+selected (Experiment A),15,turkey_2021_52221,temp_C_before_90d,1.8288342354161238
+selected (Experiment A),15,turkey_2021_52221,rain_mm_after_30d,1.8688839685369094
+selected + temp_C_after_30d,1,mugla_2021_51935,fraction_inside,1.1880870030222481
+selected + temp_C_after_30d,1,mugla_2021_51935,prefire_ndvi,14.944419370445484
+selected + temp_C_after_30d,1,mugla_2021_51935,prefire_nbr,10.62389569022684
+selected + temp_C_after_30d,1,mugla_2021_51935,postfire_early_ndvi,9.26226190700544
+selected + temp_C_after_30d,1,mugla_2021_51935,dnbr,10.242186595177886
+selected + temp_C_after_30d,1,mugla_2021_51935,rain_mm_before_90d,3.244058675085741
+selected + temp_C_after_30d,1,mugla_2021_51935,temp_C_before_90d,5.361335269482386
+selected + temp_C_after_30d,1,mugla_2021_51935,rain_mm_after_30d,3.063150039994593
+selected + temp_C_after_30d,1,mugla_2021_51935,temp_C_after_30d,5.644403522622332
+selected + temp_C_after_30d,2,mugla_2021_51941,fraction_inside,1.2384557490660772
+selected + temp_C_after_30d,2,mugla_2021_51941,prefire_ndvi,14.302953445599927
+selected + temp_C_after_30d,2,mugla_2021_51941,prefire_nbr,10.341055911305228
+selected + temp_C_after_30d,2,mugla_2021_51941,postfire_early_ndvi,9.445803766839186
+selected + temp_C_after_30d,2,mugla_2021_51941,dnbr,10.188353309795906
+selected + temp_C_after_30d,2,mugla_2021_51941,rain_mm_before_90d,1.90010143142043
+selected + temp_C_after_30d,2,mugla_2021_51941,temp_C_before_90d,6.2935583568939
+selected + temp_C_after_30d,2,mugla_2021_51941,rain_mm_after_30d,1.8150041765655218
+selected + temp_C_after_30d,2,mugla_2021_51941,temp_C_after_30d,6.810056572582801
+selected + temp_C_after_30d,3,mugla_2021_51942,fraction_inside,1.1944004587932526
+selected + temp_C_after_30d,3,mugla_2021_51942,prefire_ndvi,18.17338760278889
+selected + temp_C_after_30d,3,mugla_2021_51942,prefire_nbr,10.219005058468735
+selected + temp_C_after_30d,3,mugla_2021_51942,postfire_early_ndvi,11.442294567605973
+selected + temp_C_after_30d,3,mugla_2021_51942,dnbr,13.163430655601559
+selected + temp_C_after_30d,3,mugla_2021_51942,rain_mm_before_90d,1.968114162489165
+selected + temp_C_after_30d,3,mugla_2021_51942,temp_C_before_90d,6.323515408754208
+selected + temp_C_after_30d,3,mugla_2021_51942,rain_mm_after_30d,1.8337690355600553
+selected + temp_C_after_30d,3,mugla_2021_51942,temp_C_after_30d,6.9173030531949
+selected + temp_C_after_30d,4,mugla_2021_52429,fraction_inside,1.2025149375780122
+selected + temp_C_after_30d,4,mugla_2021_52429,prefire_ndvi,14.308414976429999
+selected + temp_C_after_30d,4,mugla_2021_52429,prefire_nbr,10.454169523675509
+selected + temp_C_after_30d,4,mugla_2021_52429,postfire_early_ndvi,9.4901522057525
+selected + temp_C_after_30d,4,mugla_2021_52429,dnbr,10.884051985461392
+selected + temp_C_after_30d,4,mugla_2021_52429,rain_mm_before_90d,2.212091649325615
+selected + temp_C_after_30d,4,mugla_2021_52429,temp_C_before_90d,7.8138119916685485
+selected + temp_C_after_30d,4,mugla_2021_52429,rain_mm_after_30d,2.056301929606789
+selected + temp_C_after_30d,4,mugla_2021_52429,temp_C_after_30d,7.283091171095047
+selected + temp_C_after_30d,5,turkey_2021_50667,fraction_inside,1.1911605386964574
+selected + temp_C_after_30d,5,turkey_2021_50667,prefire_ndvi,14.64320628467454
+selected + temp_C_after_30d,5,turkey_2021_50667,prefire_nbr,10.51294079197259
+selected + temp_C_after_30d,5,turkey_2021_50667,postfire_early_ndvi,9.974692053792532
+selected + temp_C_after_30d,5,turkey_2021_50667,dnbr,11.248190932794088
+selected + temp_C_after_30d,5,turkey_2021_50667,rain_mm_before_90d,2.1130652400735306
+selected + temp_C_after_30d,5,turkey_2021_50667,temp_C_before_90d,9.853688959771807
+selected + temp_C_after_30d,5,turkey_2021_50667,rain_mm_after_30d,1.990953334296141
+selected + temp_C_after_30d,5,turkey_2021_50667,temp_C_after_30d,10.292683265661635
+selected + temp_C_after_30d,6,turkey_2021_51232,fraction_inside,1.2087677336939924
+selected + temp_C_after_30d,6,turkey_2021_51232,prefire_ndvi,13.88709438210566
+selected + temp_C_after_30d,6,turkey_2021_51232,prefire_nbr,9.906881713395032
+selected + temp_C_after_30d,6,turkey_2021_51232,postfire_early_ndvi,9.970255675889788
+selected + temp_C_after_30d,6,turkey_2021_51232,dnbr,11.130178472635137
+selected + temp_C_after_30d,6,turkey_2021_51232,rain_mm_before_90d,2.014632830381595
+selected + temp_C_after_30d,6,turkey_2021_51232,temp_C_before_90d,6.182492180589733
+selected + temp_C_after_30d,6,turkey_2021_51232,rain_mm_after_30d,2.0187082038699597
+selected + temp_C_after_30d,6,turkey_2021_51232,temp_C_after_30d,6.632456840172398
+selected + temp_C_after_30d,7,turkey_2021_51240,fraction_inside,1.1930439022747887
+selected + temp_C_after_30d,7,turkey_2021_51240,prefire_ndvi,14.04983668199231
+selected + temp_C_after_30d,7,turkey_2021_51240,prefire_nbr,10.333600472732247
+selected + temp_C_after_30d,7,turkey_2021_51240,postfire_early_ndvi,9.905359647420052
+selected + temp_C_after_30d,7,turkey_2021_51240,dnbr,11.205157273653983
+selected + temp_C_after_30d,7,turkey_2021_51240,rain_mm_before_90d,2.098912637570287
+selected + temp_C_after_30d,7,turkey_2021_51240,temp_C_before_90d,5.293299318989273
+selected + temp_C_after_30d,7,turkey_2021_51240,rain_mm_after_30d,1.89789204763945
+selected + temp_C_after_30d,7,turkey_2021_51240,temp_C_after_30d,5.559605344719557
+selected + temp_C_after_30d,8,turkey_2021_51485,fraction_inside,1.1946459698460385
+selected + temp_C_after_30d,8,turkey_2021_51485,prefire_ndvi,14.553202159276392
+selected + temp_C_after_30d,8,turkey_2021_51485,prefire_nbr,9.988443784599793
+selected + temp_C_after_30d,8,turkey_2021_51485,postfire_early_ndvi,10.267405868636796
+selected + temp_C_after_30d,8,turkey_2021_51485,dnbr,11.633530185104233
+selected + temp_C_after_30d,8,turkey_2021_51485,rain_mm_before_90d,2.0129891257193937
+selected + temp_C_after_30d,8,turkey_2021_51485,temp_C_before_90d,6.052053776250072
+selected + temp_C_after_30d,8,turkey_2021_51485,rain_mm_after_30d,1.9979466623827646
+selected + temp_C_after_30d,8,turkey_2021_51485,temp_C_after_30d,6.390821746561939
+selected + temp_C_after_30d,9,turkey_2021_51503,fraction_inside,1.193468012412475
+selected + temp_C_after_30d,9,turkey_2021_51503,prefire_ndvi,13.926127621789714
+selected + temp_C_after_30d,9,turkey_2021_51503,prefire_nbr,9.9807912929093
+selected + temp_C_after_30d,9,turkey_2021_51503,postfire_early_ndvi,9.781631566821343
+selected + temp_C_after_30d,9,turkey_2021_51503,dnbr,11.085526732998048
+selected + temp_C_after_30d,9,turkey_2021_51503,rain_mm_before_90d,1.964828638258164
+selected + temp_C_after_30d,9,turkey_2021_51503,temp_C_before_90d,5.709300058450823
+selected + temp_C_after_30d,9,turkey_2021_51503,rain_mm_after_30d,1.6990940554195684
+selected + temp_C_after_30d,9,turkey_2021_51503,temp_C_after_30d,5.958493087808323
+selected + temp_C_after_30d,10,turkey_2021_51509,fraction_inside,1.1884257258460265
+selected + temp_C_after_30d,10,turkey_2021_51509,prefire_ndvi,14.503512285525941
+selected + temp_C_after_30d,10,turkey_2021_51509,prefire_nbr,10.272500784975923
+selected + temp_C_after_30d,10,turkey_2021_51509,postfire_early_ndvi,9.718019416431401
+selected + temp_C_after_30d,10,turkey_2021_51509,dnbr,10.960871272358919
+selected + temp_C_after_30d,10,turkey_2021_51509,rain_mm_before_90d,1.969370009472256
+selected + temp_C_after_30d,10,turkey_2021_51509,temp_C_before_90d,6.147975311500121
+selected + temp_C_after_30d,10,turkey_2021_51509,rain_mm_after_30d,1.9088417586558255
+selected + temp_C_after_30d,10,turkey_2021_51509,temp_C_after_30d,7.157009475392522
+selected + temp_C_after_30d,11,turkey_2021_51519,fraction_inside,1.2052412914540014
+selected + temp_C_after_30d,11,turkey_2021_51519,prefire_ndvi,14.22025928606315
+selected + temp_C_after_30d,11,turkey_2021_51519,prefire_nbr,10.160325060619204
+selected + temp_C_after_30d,11,turkey_2021_51519,postfire_early_ndvi,9.809344682747128
+selected + temp_C_after_30d,11,turkey_2021_51519,dnbr,10.968439542460418
+selected + temp_C_after_30d,11,turkey_2021_51519,rain_mm_before_90d,2.0124204086542012
+selected + temp_C_after_30d,11,turkey_2021_51519,temp_C_before_90d,5.781598071042845
+selected + temp_C_after_30d,11,turkey_2021_51519,rain_mm_after_30d,1.7520492739835827
+selected + temp_C_after_30d,11,turkey_2021_51519,temp_C_after_30d,6.110606938153152
+selected + temp_C_after_30d,12,turkey_2021_51797,fraction_inside,1.2131193444671213
+selected + temp_C_after_30d,12,turkey_2021_51797,prefire_ndvi,13.782155733424071
+selected + temp_C_after_30d,12,turkey_2021_51797,prefire_nbr,9.90322044926409
+selected + temp_C_after_30d,12,turkey_2021_51797,postfire_early_ndvi,8.781556308372927
+selected + temp_C_after_30d,12,turkey_2021_51797,dnbr,10.785818776966286
+selected + temp_C_after_30d,12,turkey_2021_51797,rain_mm_before_90d,2.4326992093844764
+selected + temp_C_after_30d,12,turkey_2021_51797,temp_C_before_90d,4.601421289709281
+selected + temp_C_after_30d,12,turkey_2021_51797,rain_mm_after_30d,2.6504511093198033
+selected + temp_C_after_30d,12,turkey_2021_51797,temp_C_after_30d,5.50868489367159
+selected + temp_C_after_30d,13,turkey_2021_51931,fraction_inside,1.1955456700584401
+selected + temp_C_after_30d,13,turkey_2021_51931,prefire_ndvi,13.17378497758582
+selected + temp_C_after_30d,13,turkey_2021_51931,prefire_nbr,10.002055573370608
+selected + temp_C_after_30d,13,turkey_2021_51931,postfire_early_ndvi,12.406772151201535
+selected + temp_C_after_30d,13,turkey_2021_51931,dnbr,12.956201112765703
+selected + temp_C_after_30d,13,turkey_2021_51931,rain_mm_before_90d,2.344932755863372
+selected + temp_C_after_30d,13,turkey_2021_51931,temp_C_before_90d,4.519113777111645
+selected + temp_C_after_30d,13,turkey_2021_51931,rain_mm_after_30d,2.271390394392104
+selected + temp_C_after_30d,13,turkey_2021_51931,temp_C_after_30d,4.929381679375137
+selected + temp_C_after_30d,14,turkey_2021_51979,fraction_inside,1.1992660890371893
+selected + temp_C_after_30d,14,turkey_2021_51979,prefire_ndvi,14.632303262133062
+selected + temp_C_after_30d,14,turkey_2021_51979,prefire_nbr,10.89223426480272
+selected + temp_C_after_30d,14,turkey_2021_51979,postfire_early_ndvi,9.822559955628268
+selected + temp_C_after_30d,14,turkey_2021_51979,dnbr,11.106717670258787
+selected + temp_C_after_30d,14,turkey_2021_51979,rain_mm_before_90d,2.0868014536072432
+selected + temp_C_after_30d,14,turkey_2021_51979,temp_C_before_90d,5.883777693591829
+selected + temp_C_after_30d,14,turkey_2021_51979,rain_mm_after_30d,2.000836156598132
+selected + temp_C_after_30d,14,turkey_2021_51979,temp_C_after_30d,6.261715443725418
+selected + temp_C_after_30d,15,turkey_2021_52221,fraction_inside,1.1979965497366185
+selected + temp_C_after_30d,15,turkey_2021_52221,prefire_ndvi,14.409817043045333
+selected + temp_C_after_30d,15,turkey_2021_52221,prefire_nbr,10.36776498781699
+selected + temp_C_after_30d,15,turkey_2021_52221,postfire_early_ndvi,9.723800637392529
+selected + temp_C_after_30d,15,turkey_2021_52221,dnbr,11.084253358228988
+selected + temp_C_after_30d,15,turkey_2021_52221,rain_mm_before_90d,2.1103216091907617
+selected + temp_C_after_30d,15,turkey_2021_52221,temp_C_before_90d,5.907884701003929
+selected + temp_C_after_30d,15,turkey_2021_52221,rain_mm_after_30d,2.0174177137007367
+selected + temp_C_after_30d,15,turkey_2021_52221,temp_C_after_30d,6.27831300041559
+all non-redundant + all climate,1,mugla_2021_51935,fraction_inside,1.2313709730932703
+all non-redundant + all climate,1,mugla_2021_51935,prefire_ndvi,15.80309020002653
+all non-redundant + all climate,1,mugla_2021_51935,prefire_nbr,10.87803246364822
+all non-redundant + all climate,1,mugla_2021_51935,postfire_early_ndvi,9.978374685131302
+all non-redundant + all climate,1,mugla_2021_51935,dnbr,10.825175293012242
+all non-redundant + all climate,1,mugla_2021_51935,temp_C_before_90d,35.82696441268631
+all non-redundant + all climate,1,mugla_2021_51935,rain_mm_before_90d,4.684183907216027
+all non-redundant + all climate,1,mugla_2021_51935,temp_C_before_30d,29.701878951509443
+all non-redundant + all climate,1,mugla_2021_51935,rain_mm_before_30d,4.584249407834563
+all non-redundant + all climate,1,mugla_2021_51935,temp_C_after_30d,6.580787443998612
+all non-redundant + all climate,1,mugla_2021_51935,rain_mm_after_30d,4.49617854248458
+all non-redundant + all climate,2,mugla_2021_51941,fraction_inside,1.2634705858409958
+all non-redundant + all climate,2,mugla_2021_51941,prefire_ndvi,15.780563303043644
+all non-redundant + all climate,2,mugla_2021_51941,prefire_nbr,10.515682422948226
+all non-redundant + all climate,2,mugla_2021_51941,postfire_early_ndvi,10.377138696475425
+all non-redundant + all climate,2,mugla_2021_51941,dnbr,11.236719298998393
+all non-redundant + all climate,2,mugla_2021_51941,temp_C_before_90d,46.62634347772566
+all non-redundant + all climate,2,mugla_2021_51941,rain_mm_before_90d,3.1688078529360912
+all non-redundant + all climate,2,mugla_2021_51941,temp_C_before_30d,35.65561629647262
+all non-redundant + all climate,2,mugla_2021_51941,rain_mm_before_30d,4.315825427057539
+all non-redundant + all climate,2,mugla_2021_51941,temp_C_after_30d,8.391824938993341
+all non-redundant + all climate,2,mugla_2021_51941,rain_mm_after_30d,2.967516238052015
+all non-redundant + all climate,3,mugla_2021_51942,fraction_inside,1.2395691272475604
+all non-redundant + all climate,3,mugla_2021_51942,prefire_ndvi,18.186121602835247
+all non-redundant + all climate,3,mugla_2021_51942,prefire_nbr,10.434692629347543
+all non-redundant + all climate,3,mugla_2021_51942,postfire_early_ndvi,11.578230878606199
+all non-redundant + all climate,3,mugla_2021_51942,dnbr,13.247784053697814
+all non-redundant + all climate,3,mugla_2021_51942,temp_C_before_90d,45.33615856462309
+all non-redundant + all climate,3,mugla_2021_51942,rain_mm_before_90d,3.098740077902354
+all non-redundant + all climate,3,mugla_2021_51942,temp_C_before_30d,40.776356254904364
+all non-redundant + all climate,3,mugla_2021_51942,rain_mm_before_30d,4.7305950696317804
+all non-redundant + all climate,3,mugla_2021_51942,temp_C_after_30d,7.424146095682977
+all non-redundant + all climate,3,mugla_2021_51942,rain_mm_after_30d,3.0347418365552765
+all non-redundant + all climate,4,mugla_2021_52429,fraction_inside,1.2458488663346121
+all non-redundant + all climate,4,mugla_2021_52429,prefire_ndvi,15.526833046844077
+all non-redundant + all climate,4,mugla_2021_52429,prefire_nbr,10.678597249657113
+all non-redundant + all climate,4,mugla_2021_52429,postfire_early_ndvi,10.269923364579167
+all non-redundant + all climate,4,mugla_2021_52429,dnbr,11.512428770025156
+all non-redundant + all climate,4,mugla_2021_52429,temp_C_before_90d,46.38870705188774
+all non-redundant + all climate,4,mugla_2021_52429,rain_mm_before_90d,4.17533505491704
+all non-redundant + all climate,4,mugla_2021_52429,temp_C_before_30d,33.5963384006856
+all non-redundant + all climate,4,mugla_2021_52429,rain_mm_before_30d,5.006507086101976
+all non-redundant + all climate,4,mugla_2021_52429,temp_C_after_30d,8.402123037857297
+all non-redundant + all climate,4,mugla_2021_52429,rain_mm_after_30d,3.312151721876652
+all non-redundant + all climate,5,turkey_2021_50667,fraction_inside,1.2300158046858483
+all non-redundant + all climate,5,turkey_2021_50667,prefire_ndvi,15.740130621429534
+all non-redundant + all climate,5,turkey_2021_50667,prefire_nbr,10.661786949439126
+all non-redundant + all climate,5,turkey_2021_50667,postfire_early_ndvi,10.74589076857166
+all non-redundant + all climate,5,turkey_2021_50667,dnbr,11.947987730571379
+all non-redundant + all climate,5,turkey_2021_50667,temp_C_before_90d,39.53257188833277
+all non-redundant + all climate,5,turkey_2021_50667,rain_mm_before_90d,3.5161148092399714
+all non-redundant + all climate,5,turkey_2021_50667,temp_C_before_30d,29.086925548891013
+all non-redundant + all climate,5,turkey_2021_50667,rain_mm_before_30d,4.441025324150374
+all non-redundant + all climate,5,turkey_2021_50667,temp_C_after_30d,10.835827611537939
+all non-redundant + all climate,5,turkey_2021_50667,rain_mm_after_30d,3.3184216876971564
+all non-redundant + all climate,6,turkey_2021_51232,fraction_inside,1.246335310189253
+all non-redundant + all climate,6,turkey_2021_51232,prefire_ndvi,14.642868293779168
+all non-redundant + all climate,6,turkey_2021_51232,prefire_nbr,10.055267070099962
+all non-redundant + all climate,6,turkey_2021_51232,postfire_early_ndvi,10.630234538158952
+all non-redundant + all climate,6,turkey_2021_51232,dnbr,11.755570889809745
+all non-redundant + all climate,6,turkey_2021_51232,temp_C_before_90d,41.492053180800944
+all non-redundant + all climate,6,turkey_2021_51232,rain_mm_before_90d,3.4688795158404186
+all non-redundant + all climate,6,turkey_2021_51232,temp_C_before_30d,32.56123280366658
+all non-redundant + all climate,6,turkey_2021_51232,rain_mm_before_30d,4.646149859733902
+all non-redundant + all climate,6,turkey_2021_51232,temp_C_after_30d,7.620435974561023
+all non-redundant + all climate,6,turkey_2021_51232,rain_mm_after_30d,3.530749029643269
+all non-redundant + all climate,7,turkey_2021_51240,fraction_inside,1.2335124011319216
+all non-redundant + all climate,7,turkey_2021_51240,prefire_ndvi,15.233183761518458
+all non-redundant + all climate,7,turkey_2021_51240,prefire_nbr,10.446528856866033
+all non-redundant + all climate,7,turkey_2021_51240,postfire_early_ndvi,10.564119741980905
+all non-redundant + all climate,7,turkey_2021_51240,dnbr,11.740834974612097
+all non-redundant + all climate,7,turkey_2021_51240,temp_C_before_90d,41.699861228788976
+all non-redundant + all climate,7,turkey_2021_51240,rain_mm_before_90d,3.5473645616455256
+all non-redundant + all climate,7,turkey_2021_51240,temp_C_before_30d,34.20042780874359
+all non-redundant + all climate,7,turkey_2021_51240,rain_mm_before_30d,4.320910472047982
+all non-redundant + all climate,7,turkey_2021_51240,temp_C_after_30d,6.377272609861273
+all non-redundant + all climate,7,turkey_2021_51240,rain_mm_after_30d,3.2743831265489556
+all non-redundant + all climate,8,turkey_2021_51485,fraction_inside,1.2348829600529898
+all non-redundant + all climate,8,turkey_2021_51485,prefire_ndvi,15.35422407657827
+all non-redundant + all climate,8,turkey_2021_51485,prefire_nbr,10.0905655240371
+all non-redundant + all climate,8,turkey_2021_51485,postfire_early_ndvi,11.012925295365894
+all non-redundant + all climate,8,turkey_2021_51485,dnbr,12.326574339556192
+all non-redundant + all climate,8,turkey_2021_51485,temp_C_before_90d,39.57957264829511
+all non-redundant + all climate,8,turkey_2021_51485,rain_mm_before_90d,3.434970493810598
+all non-redundant + all climate,8,turkey_2021_51485,temp_C_before_30d,31.67843041142904
+all non-redundant + all climate,8,turkey_2021_51485,rain_mm_before_30d,4.554845993665873
+all non-redundant + all climate,8,turkey_2021_51485,temp_C_after_30d,7.214847816290568
+all non-redundant + all climate,8,turkey_2021_51485,rain_mm_after_30d,3.3790646065422547
+all non-redundant + all climate,9,turkey_2021_51503,fraction_inside,1.2271315984032642
+all non-redundant + all climate,9,turkey_2021_51503,prefire_ndvi,15.016961697981408
+all non-redundant + all climate,9,turkey_2021_51503,prefire_nbr,10.142828646276824
+all non-redundant + all climate,9,turkey_2021_51503,postfire_early_ndvi,10.429429153205348
+all non-redundant + all climate,9,turkey_2021_51503,dnbr,11.732580790242487
+all non-redundant + all climate,9,turkey_2021_51503,temp_C_before_90d,44.25417951696841
+all non-redundant + all climate,9,turkey_2021_51503,rain_mm_before_90d,3.5141492046742084
+all non-redundant + all climate,9,turkey_2021_51503,temp_C_before_30d,36.362903268191864
+all non-redundant + all climate,9,turkey_2021_51503,rain_mm_before_30d,4.528112237006881
+all non-redundant + all climate,9,turkey_2021_51503,temp_C_after_30d,6.863585370428658
+all non-redundant + all climate,9,turkey_2021_51503,rain_mm_after_30d,3.2931223074214757
+all non-redundant + all climate,10,turkey_2021_51509,fraction_inside,1.2275242819030552
+all non-redundant + all climate,10,turkey_2021_51509,prefire_ndvi,15.754276218258656
+all non-redundant + all climate,10,turkey_2021_51509,prefire_nbr,10.482801363545164
+all non-redundant + all climate,10,turkey_2021_51509,postfire_early_ndvi,10.474338662341601
+all non-redundant + all climate,10,turkey_2021_51509,dnbr,11.681108444413
+all non-redundant + all climate,10,turkey_2021_51509,temp_C_before_90d,41.42328912030746
+all non-redundant + all climate,10,turkey_2021_51509,rain_mm_before_90d,2.6340026973646244
+all non-redundant + all climate,10,turkey_2021_51509,temp_C_before_30d,32.70093771889221
+all non-redundant + all climate,10,turkey_2021_51509,rain_mm_before_30d,3.571451396567595
+all non-redundant + all climate,10,turkey_2021_51509,temp_C_after_30d,8.172926479752261
+all non-redundant + all climate,10,turkey_2021_51509,rain_mm_after_30d,3.464295731835982
+all non-redundant + all climate,11,turkey_2021_51519,fraction_inside,1.2398603648654947
+all non-redundant + all climate,11,turkey_2021_51519,prefire_ndvi,15.180421252889984
+all non-redundant + all climate,11,turkey_2021_51519,prefire_nbr,10.326748587353853
+all non-redundant + all climate,11,turkey_2021_51519,postfire_early_ndvi,10.565228855528115
+all non-redundant + all climate,11,turkey_2021_51519,dnbr,11.71381690626586
+all non-redundant + all climate,11,turkey_2021_51519,temp_C_before_90d,40.22986240485657
+all non-redundant + all climate,11,turkey_2021_51519,rain_mm_before_90d,3.40622096535775
+all non-redundant + all climate,11,turkey_2021_51519,temp_C_before_30d,32.972278298813016
+all non-redundant + all climate,11,turkey_2021_51519,rain_mm_before_30d,4.279490474958791
+all non-redundant + all climate,11,turkey_2021_51519,temp_C_after_30d,6.883111277879719
+all non-redundant + all climate,11,turkey_2021_51519,rain_mm_after_30d,3.093192692550267
+all non-redundant + all climate,12,turkey_2021_51797,fraction_inside,1.2612413324834897
+all non-redundant + all climate,12,turkey_2021_51797,prefire_ndvi,14.935289695431349
+all non-redundant + all climate,12,turkey_2021_51797,prefire_nbr,10.097209175694877
+all non-redundant + all climate,12,turkey_2021_51797,postfire_early_ndvi,9.492402779779756
+all non-redundant + all climate,12,turkey_2021_51797,dnbr,11.524818822522786
+all non-redundant + all climate,12,turkey_2021_51797,temp_C_before_90d,31.189859926108763
+all non-redundant + all climate,12,turkey_2021_51797,rain_mm_before_90d,15.557753152142253
+all non-redundant + all climate,12,turkey_2021_51797,temp_C_before_30d,29.65996761457011
+all non-redundant + all climate,12,turkey_2021_51797,rain_mm_before_30d,14.650328260419482
+all non-redundant + all climate,12,turkey_2021_51797,temp_C_after_30d,14.996495701764706
+all non-redundant + all climate,12,turkey_2021_51797,rain_mm_after_30d,3.5296074583600725
+all non-redundant + all climate,13,turkey_2021_51931,fraction_inside,1.2061521630690748
+all non-redundant + all climate,13,turkey_2021_51931,prefire_ndvi,15.626949400067387
+all non-redundant + all climate,13,turkey_2021_51931,prefire_nbr,10.196233335986404
+all non-redundant + all climate,13,turkey_2021_51931,postfire_early_ndvi,13.479099546222727
+all non-redundant + all climate,13,turkey_2021_51931,dnbr,13.799335191156779
+all non-redundant + all climate,13,turkey_2021_51931,temp_C_before_90d,83.07037911050018
+all non-redundant + all climate,13,turkey_2021_51931,rain_mm_before_90d,5.1928999953380846
+all non-redundant + all climate,13,turkey_2021_51931,temp_C_before_30d,52.79643364977034
+all non-redundant + all climate,13,turkey_2021_51931,rain_mm_before_30d,7.399705153125489
+all non-redundant + all climate,13,turkey_2021_51931,temp_C_after_30d,7.054720712399183
+all non-redundant + all climate,13,turkey_2021_51931,rain_mm_after_30d,6.482804072699424
+all non-redundant + all climate,14,turkey_2021_51979,fraction_inside,1.2389950751634171
+all non-redundant + all climate,14,turkey_2021_51979,prefire_ndvi,15.55992990712163
+all non-redundant + all climate,14,turkey_2021_51979,prefire_nbr,11.021331446085648
+all non-redundant + all climate,14,turkey_2021_51979,postfire_early_ndvi,10.532422277102503
+all non-redundant + all climate,14,turkey_2021_51979,dnbr,11.757821690144887
+all non-redundant + all climate,14,turkey_2021_51979,temp_C_before_90d,39.04034560651926
+all non-redundant + all climate,14,turkey_2021_51979,rain_mm_before_90d,3.518935546506257
+all non-redundant + all climate,14,turkey_2021_51979,temp_C_before_30d,31.34596149674515
+all non-redundant + all climate,14,turkey_2021_51979,rain_mm_before_30d,4.497606553580121
+all non-redundant + all climate,14,turkey_2021_51979,temp_C_after_30d,7.13946471133903
+all non-redundant + all climate,14,turkey_2021_51979,rain_mm_after_30d,3.3230050656463224
+all non-redundant + all climate,15,turkey_2021_52221,fraction_inside,1.236918131914038
+all non-redundant + all climate,15,turkey_2021_52221,prefire_ndvi,15.386332840733933
+all non-redundant + all climate,15,turkey_2021_52221,prefire_nbr,10.564997330032313
+all non-redundant + all climate,15,turkey_2021_52221,postfire_early_ndvi,10.436377115128705
+all non-redundant + all climate,15,turkey_2021_52221,dnbr,11.743232309329215
+all non-redundant + all climate,15,turkey_2021_52221,temp_C_before_90d,39.2406722925005
+all non-redundant + all climate,15,turkey_2021_52221,rain_mm_before_90d,3.5109483348858457
+all non-redundant + all climate,15,turkey_2021_52221,temp_C_before_30d,31.55344929191026
+all non-redundant + all climate,15,turkey_2021_52221,rain_mm_before_30d,4.51918374436058
+all non-redundant + all climate,15,turkey_2021_52221,temp_C_after_30d,7.153535990544821
+all non-redundant + all climate,15,turkey_2021_52221,rain_mm_after_30d,3.3854440133329087

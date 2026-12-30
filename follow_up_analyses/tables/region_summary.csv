@@ -1,0 +1,46 @@
+model,region,h,fires,cells,RMSE,R2_median
+Dummy (mean),Adana–Osmaniye,+2y,4,176,0.138,-2.777
+Dummy (mean),Adana–Osmaniye,+4y,4,176,0.113,-1.289
+Dummy (mean),Adana–Osmaniye,May0,4,176,0.092,-0.697
+Dummy (mean),Antalya,+2y,3,924,0.087,-0.047
+Dummy (mean),Antalya,+4y,3,924,0.097,-0.137
+Dummy (mean),Antalya,May0,3,924,0.084,-0.169
+Dummy (mean),Mersin,+2y,3,187,0.121,-4.213
+Dummy (mean),Mersin,+4y,3,187,0.125,-3.091
+Dummy (mean),Mersin,May0,3,187,0.099,-0.824
+Dummy (mean),Muğla,+2y,4,701,0.092,-0.234
+Dummy (mean),Muğla,+4y,4,701,0.102,-0.385
+Dummy (mean),Muğla,May0,4,700,0.09,-0.023
+Dummy (mean),Inner Aegean,+2y,1,19,0.072,-0.543
+Dummy (mean),Inner Aegean,+4y,1,19,0.083,-1.548
+Dummy (mean),Inner Aegean,May0,1,19,0.061,-1.071
+LR | B,Adana–Osmaniye,+2y,4,176,0.091,-0.076
+LR | B,Adana–Osmaniye,+4y,4,176,0.083,-0.395
+LR | B,Adana–Osmaniye,May0,4,176,0.071,-0.032
+LR | B,Antalya,+2y,3,924,0.067,0.461
+LR | B,Antalya,+4y,3,924,0.057,0.526
+LR | B,Antalya,May0,3,924,0.043,0.678
+LR | B,Mersin,+2y,3,187,0.051,0.101
+LR | B,Mersin,+4y,3,187,0.059,0.01
+LR | B,Mersin,May0,3,187,0.044,0.699
+LR | B,Muğla,+2y,4,701,0.084,-0.062
+LR | B,Muğla,+4y,4,701,0.06,0.434
+LR | B,Muğla,May0,4,700,0.042,0.735
+LR | B,Inner Aegean,+2y,1,19,0.074,-0.631
+LR | B,Inner Aegean,+4y,1,19,0.046,0.211
+LR | B,Inner Aegean,May0,1,19,0.06,-0.975
+XGB | B (tuned),Adana–Osmaniye,+2y,4,176,0.079,0.188
+XGB | B (tuned),Adana–Osmaniye,+4y,4,176,0.064,0.425
+XGB | B (tuned),Adana–Osmaniye,May0,4,176,0.074,-0.066
+XGB | B (tuned),Antalya,+2y,3,924,0.065,0.418
+XGB | B (tuned),Antalya,+4y,3,924,0.056,0.562
+XGB | B (tuned),Antalya,May0,3,924,0.043,0.712
+XGB | B (tuned),Mersin,+2y,3,187,0.055,0.033
+XGB | B (tuned),Mersin,+4y,3,187,0.058,-0.014
+XGB | B (tuned),Mersin,May0,3,187,0.047,0.704
+XGB | B (tuned),Muğla,+2y,4,701,0.063,0.403
+XGB | B (tuned),Muğla,+4y,4,701,0.055,0.54
+XGB | B (tuned),Muğla,May0,4,700,0.043,0.746
+XGB | B (tuned),Inner Aegean,+2y,1,19,0.057,0.019
+XGB | B (tuned),Inner Aegean,+4y,1,19,0.059,-0.306
+XGB | B (tuned),Inner Aegean,May0,1,19,0.058,-0.889

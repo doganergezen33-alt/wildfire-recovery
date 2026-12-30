@@ -1,0 +1,115 @@
+turkey_2021_51503 | EFFIS 51503 | earlier files match this perimeter: False
+02_data_collection_complete.ipynb, cell 5:33: UserWarning: FigureCanvasAgg is non-interactive, and thus cannot be shown
+             fire_id  ...                             geometry_path
+0  turkey_2021_51503  ...  data/raw/fires/turkey_2021_51503.geojson
+
+[1 rows x 10 columns]
+             fire_id          window       start end_exclusive    role
+0  turkey_2021_51503         prefire  2021-06-28    2021-07-28   input
+1  turkey_2021_51503  postfire_early  2021-08-01    2021-08-31   input
+2  turkey_2021_51503           may_0  2022-05-01    2022-06-01  target
+3  turkey_2021_51503     may_plus_2y  2024-05-01    2024-06-01  target
+4  turkey_2021_51503     may_plus_4y  2026-05-01    2026-06-01  target
+            detections
+acq_date              
+2021-07-28           2
+2021-07-29          26
+2021-07-30           3
+                scenes
+window                
+prefire             12
+postfire_early      12
+may_0               12
+may_plus_2y         12
+may_plus_4y         18
+1/66  may_0  20220503T082559_20220503T083512_T36SYG  signal_ok
+2/66  may_0  20220505T081611_20220505T082252_T36SYG  signal_ok
+3/66  may_0  20220508T082611_20220508T083304_T36SYG  signal_ok
+4/66  may_0  20220510T081559_20220510T082248_T36SYG  signal_ok
+5/66  may_0  20220513T082559_20220513T082940_T36SYG  signal_ok
+6/66  may_0  20220515T081611_20220515T082255_T36SYG  signal_ok
+7/66  may_0  20220518T082611_20220518T083913_T36SYG  signal_ok
+8/66  may_0  20220520T081559_20220520T082250_T36SYG  signal_ok
+9/66  may_0  20220523T082559_20220523T082946_T36SYG  signal_ok
+10/66  may_0  20220525T081611_20220525T082258_T36SYG  signal_ok
+11/66  may_0  20220528T082611_20220528T083641_T36SYG  signal_ok
+12/66  may_0  20220530T081609_20220530T082247_T36SYG  signal_ok
+13/66  may_plus_2y  20240502T082559_20240502T083649_T36SYG  signal_ok
+14/66  may_plus_2y  20240504T081611_20240504T082059_T36SYG  signal_ok
+15/66  may_plus_2y  20240507T082601_20240507T082914_T36SYG  signal_ok
+16/66  may_plus_2y  20240509T081609_20240509T082103_T36SYG  signal_ok
+17/66  may_plus_2y  20240512T082559_20240512T083516_T36SYG  signal_ok
+18/66  may_plus_2y  20240514T081611_20240514T082251_T36SYG  signal_ok
+19/66  may_plus_2y  20240517T082601_20240517T083926_T36SYG  signal_ok
+20/66  may_plus_2y  20240519T081559_20240519T082822_T36SYG  signal_ok
+21/66  may_plus_2y  20240522T082559_20240522T083725_T36SYG  signal_ok
+22/66  may_plus_2y  20240524T081601_20240524T082623_T36SYG  signal_ok
+23/66  may_plus_2y  20240527T082601_20240527T083202_T36SYG  signal_ok
+24/66  may_plus_2y  20240529T081609_20240529T082855_T36SYG  signal_ok
+25/66  may_plus_4y  20260502T082559_20260502T083324_T36SYG  signal_ok
+26/66  may_plus_4y  20260504T081611_20260504T082647_T36SYG  signal_ok
+27/66  may_plus_4y  20260506T082551_20260506T082554_T36SYG  signal_ok
+28/66  may_plus_4y  20260507T082651_20260507T083309_T36SYG  signal_ok
+29/66  may_plus_4y  20260509T081559_20260509T082741_T36SYG  signal_ok
+30/66  may_plus_4y  20260509T083521_20260509T083524_T36SYG  signal_ok
+31/66  may_plus_4y  20260512T082559_20260512T083317_T36SYG  signal_ok
+32/66  may_plus_4y  20260514T081601_20260514T082143_T36SYG  signal_ok
+33/66  may_plus_4y  20260516T082021_20260516T082021_T36SYG  signal_ok
+34/66  may_plus_4y  20260517T082601_20260517T083327_T36SYG  signal_ok
+35/66  may_plus_4y  20260519T081559_20260519T082411_T36SYG  signal_ok
+36/66  may_plus_4y  20260519T082751_20260519T083915_T36SYG  signal_ok
+37/66  may_plus_4y  20260522T082559_20260522T083320_T36SYG  signal_ok
+38/66  may_plus_4y  20260524T081601_20260524T082311_T36SYG  signal_ok
+39/66  may_plus_4y  20260526T082601_20260526T082558_T36SYG  signal_ok
+40/66  may_plus_4y  20260527T082601_20260527T083324_T36SYG  signal_ok
+41/66  may_plus_4y  20260529T081559_20260529T082220_T36SYG  signal_ok
+42/66  may_plus_4y  20260529T083531_20260529T083643_T36SYG  signal_ok
+43/66  postfire_early  20210801T082611_20210801T083224_T36SYG  signal_ok
+44/66  postfire_early  20210803T081609_20210803T082921_T36SYG  signal_ok
+45/66  postfire_early  20210806T082609_20210806T082950_T36SYG  signal_ok
+46/66  postfire_early  20210808T081611_20210808T082250_T36SYG  signal_ok
+47/66  postfire_early  20210811T082601_20210811T083527_T36SYG  signal_ok
+48/66  postfire_early  20210813T081609_20210813T082645_T36SYG  signal_ok
+49/66  postfire_early  20210816T082559_20210816T083901_T36SYG  signal_ok
+50/66  postfire_early  20210818T081611_20210818T082253_T36SYG  signal_ok
+51/66  postfire_early  20210821T082601_20210821T083302_T36SYG  signal_ok
+52/66  postfire_early  20210823T081559_20210823T082104_T36SYG  signal_ok
+53/66  postfire_early  20210826T082559_20210826T083740_T36SYG  signal_ok
+54/66  postfire_early  20210828T081611_20210828T082249_T36SYG  signal_ok
+55/66  prefire  20210629T081611_20210629T082249_T36SYG  signal_ok
+56/66  prefire  20210702T082601_20210702T082955_T36SYG  signal_ok
+57/66  prefire  20210704T081609_20210704T082900_T36SYG  signal_ok
+58/66  prefire  20210707T082609_20210707T083157_T36SYG  signal_ok
+59/66  prefire  20210709T081611_20210709T082254_T36SYG  signal_ok
+60/66  prefire  20210712T082611_20210712T083122_T36SYG  signal_ok
+61/66  prefire  20210714T081609_20210714T082615_T36SYG  signal_ok
+62/66  prefire  20210717T082609_20210717T083907_T36SYG  signal_ok
+63/66  prefire  20210719T081611_20210719T082254_T36SYG  signal_ok
+64/66  prefire  20210722T082611_20210722T083303_T36SYG  signal_ok
+65/66  prefire  20210724T081609_20210724T082126_T36SYG  signal_ok
+66/66  prefire  20210727T082609_20210727T083512_T36SYG  signal_ok
+quality_status  signal_ok
+window                   
+prefire                12
+postfire_early         12
+may_0                  12
+may_plus_2y            12
+may_plus_4y            18
+                 temperature_2m_K  precipitation_m
+climate_cell_id                                   
+c2155_r526                    124              124
+c2155_r527                    124              124
+c2156_r526                    124              124
+c2156_r527                    124              124
+quality_status  inventoried  signal_ok collection_status
+window                                                  
+prefire                  12         12             ready
+postfire_early           12         12             ready
+may_0                    12         12             ready
+may_plus_2y              12         12             ready
+may_plus_4y              18         18             ready
+ERA5-Land days: 124 | native cells: 4
+                  missing_measurements
+temperature_2m_K                     0
+precipitation_m                      0
+Preprocessing reads /home/theduck/Desktop/university_materials/year_3/semester_1/AID202/group_project/wildfire_recovery_ml/wildfire_recovery/data/metadata/turkey_2021_51503/scenes_quality.csv

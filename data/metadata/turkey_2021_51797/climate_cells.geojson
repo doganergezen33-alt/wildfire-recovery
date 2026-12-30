@@ -1,0 +1,13 @@
+{
+"type": "FeatureCollection",
+"name": "tmpnlh177jk.partial",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "climate_cell_id": "c2119_r532" }, "geometry": { "type": "Polygon", "coordinates": [ [ [ 31.95, 36.75 ], [ 31.95, 36.85 ], [ 31.85, 36.85 ], [ 31.85, 36.75 ], [ 31.95, 36.75 ] ] ] } },
+{ "type": "Feature", "properties": { "climate_cell_id": "c2120_r532" }, "geometry": { "type": "Polygon", "coordinates": [ [ [ 32.05, 36.75 ], [ 32.05, 36.85 ], [ 31.95, 36.85 ], [ 31.95, 36.75 ], [ 32.05, 36.75 ] ] ] } },
+{ "type": "Feature", "properties": { "climate_cell_id": "c2121_r532" }, "geometry": { "type": "Polygon", "coordinates": [ [ [ 32.15, 36.75 ], [ 32.15, 36.85 ], [ 32.05, 36.85 ], [ 32.05, 36.75 ], [ 32.15, 36.75 ] ] ] } },
+{ "type": "Feature", "properties": { "climate_cell_id": "c2119_r533" }, "geometry": { "type": "Polygon", "coordinates": [ [ [ 31.95, 36.65 ], [ 31.95, 36.75 ], [ 31.85, 36.75 ], [ 31.85, 36.65 ], [ 31.95, 36.65 ] ] ] } },
+{ "type": "Feature", "properties": { "climate_cell_id": "c2120_r533" }, "geometry": { "type": "Polygon", "coordinates": [ [ [ 32.05, 36.65 ], [ 32.05, 36.75 ], [ 31.95, 36.75 ], [ 31.95, 36.65 ], [ 32.05, 36.65 ] ] ] } },
+{ "type": "Feature", "properties": { "climate_cell_id": "c2121_r533" }, "geometry": { "type": "Polygon", "coordinates": [ [ [ 32.15, 36.65 ], [ 32.15, 36.75 ], [ 32.05, 36.75 ], [ 32.05, 36.65 ], [ 32.15, 36.65 ] ] ] } }
+]
+}

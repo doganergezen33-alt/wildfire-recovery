@@ -1,0 +1,14 @@
+# Packages needed by data_analysis/04-14 (in addition to requirements-wildfire.txt).
+numpy>=1.26
+pandas>=2.2
+scipy>=1.11
+scikit-learn>=1.4
+matplotlib>=3.8
+geopandas>=1.0          # notebook 04: geometry check of analysis_cells.geojson
+xgboost>=2.0            # notebooks 09-14
+shap>=0.45              # notebook 13
+joblib>=1.3
+ipykernel>=6
+# Optional, only to execute the notebooks headless:
+nbformat>=5.9
+nbclient>=0.10

@@ -1,0 +1,22 @@
+model,h,R2_pooled,R2_fire_means,R2_within_fire_median
+Dummy (mean),May0,-0.019,-0.1,-0.169
+Dummy (mean),+2y,-0.033,-0.083,-0.275
+Dummy (mean),+4y,-0.069,-0.095,-0.37
+LR | B,May0,0.703,0.597,0.678
+LR | B,+2y,0.342,0.533,0.101
+LR | B,+4y,0.639,0.716,0.423
+Pre-fire level (f = 1),May0,-10.38,-22.405,-10.674
+Pre-fire level (f = 1),+2y,-1.534,-1.128,-2.322
+Pre-fire level (f = 1),+4y,-0.339,-0.227,-0.835
+Recovery fraction (fitted f),May0,-0.011,-2.161,-0.473
+Recovery fraction (fitted f),+2y,-0.061,-0.415,-0.164
+Recovery fraction (fitted f),+4y,-0.305,-0.555,-0.352
+RF | B (tuned),May0,0.601,0.379,0.487
+RF | B (tuned),+2y,0.431,0.662,0.38
+RF | B (tuned),+4y,0.614,0.735,0.44
+XGB | B (tuned),May0,0.674,0.533,0.704
+XGB | B (tuned),+2y,0.521,0.73,0.23
+XGB | B (tuned),+4y,0.699,0.851,0.463
+XGB | C (tuned),May0,0.616,0.281,0.482
+XGB | C (tuned),+2y,0.578,0.776,0.378
+XGB | C (tuned),+4y,0.684,0.809,0.526

@@ -1,0 +1,19 @@
+check,times_passed
+outer train and test rows are disjoint,105
+no cell (fire_cell_id) in both outer train and test,105
+Dummy prediction equals the training-target mean,105
+f = 1 baseline has no fitted parameter,105
+recovery fraction f estimated from the training rows only,105
+LR | A_no_climate: scaler fitted on training rows,105
+LR | A: scaler fitted on training rows,105
+LR | B: scaler fitted on training rows,105
+C: scaler of original predictors fitted on training rows,105
+C: embedding scaler fitted on training rows,105
+C: PCA fitted on the training rows only,105
+LOFO: the test fire is absent from training,45
+spatial CV: no 6 km block in both train and test,15
+every model is tested on identical cells in every fold,1
+"each cell is predicted exactly once per scheme, target and model",1
+no target column among the predictors of any model,1
+k for experiment C chosen from inner-CV scores only (outer test never scored before the choice),1
+fixed-k test scores are computed after evaluation and only reported (diagnostic),1

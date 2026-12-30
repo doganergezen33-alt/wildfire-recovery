@@ -1,0 +1,97 @@
+model,target,block_km,RMSE
+RF | A (default),target_ndvi_may_0,1,0.04970395691908287
+RF | A (default),target_ndvi_may_0,2,0.051169210891285524
+RF | A (default),target_ndvi_may_0,6,0.05473823234806454
+RF | A (default),target_ndvi_may_0,10,0.05733602616228567
+RF | A (default),target_ndvi_may_plus_2y,1,0.061616680349988795
+RF | A (default),target_ndvi_may_plus_2y,2,0.06421203501402789
+RF | A (default),target_ndvi_may_plus_2y,6,0.06845721098420554
+RF | A (default),target_ndvi_may_plus_2y,10,0.07260759365793355
+RF | A (default),target_ndvi_may_plus_4y,1,0.06242754430956672
+RF | A (default),target_ndvi_may_plus_4y,2,0.06457332027915816
+RF | A (default),target_ndvi_may_plus_4y,6,0.06970807864193311
+RF | A (default),target_ndvi_may_plus_4y,10,0.07420197733467968
+RF | B (default),target_ndvi_may_0,1,0.04233509317435191
+RF | B (default),target_ndvi_may_0,2,0.04351632894181618
+RF | B (default),target_ndvi_may_0,6,0.04537479828908346
+RF | B (default),target_ndvi_may_0,10,0.04703187543455276
+RF | B (default),target_ndvi_may_plus_2y,1,0.05120440028820113
+RF | B (default),target_ndvi_may_plus_2y,2,0.053937347928279325
+RF | B (default),target_ndvi_may_plus_2y,6,0.05780893987446502
+RF | B (default),target_ndvi_may_plus_2y,10,0.061036528304118674
+RF | B (default),target_ndvi_may_plus_4y,1,0.04912848249430779
+RF | B (default),target_ndvi_may_plus_4y,2,0.05127829448839057
+RF | B (default),target_ndvi_may_plus_4y,6,0.05409064563586789
+RF | B (default),target_ndvi_may_plus_4y,10,0.055891177810619544
+XGB | A (default),target_ndvi_may_0,1,0.04683243669302399
+XGB | A (default),target_ndvi_may_0,2,0.04968548831083091
+XGB | A (default),target_ndvi_may_0,6,0.05295400532541148
+XGB | A (default),target_ndvi_may_0,10,0.05677948365843477
+XGB | A (default),target_ndvi_may_plus_2y,1,0.05959362291450478
+XGB | A (default),target_ndvi_may_plus_2y,2,0.06195644594679954
+XGB | A (default),target_ndvi_may_plus_2y,6,0.06695535429040081
+XGB | A (default),target_ndvi_may_plus_2y,10,0.07250182981171356
+XGB | A (default),target_ndvi_may_plus_4y,1,0.0614882595523278
+XGB | A (default),target_ndvi_may_plus_4y,2,0.0639397020503085
+XGB | A (default),target_ndvi_may_plus_4y,6,0.06908357501704368
+XGB | A (default),target_ndvi_may_plus_4y,10,0.07620453015894305
+XGB | B (default),target_ndvi_may_0,1,0.03530446941934819
+XGB | B (default),target_ndvi_may_0,2,0.036501402759153916
+XGB | B (default),target_ndvi_may_0,6,0.0380596854078634
+XGB | B (default),target_ndvi_may_0,10,0.03987585338302287
+XGB | B (default),target_ndvi_may_plus_2y,1,0.043892079106993054
+XGB | B (default),target_ndvi_may_plus_2y,2,0.04699280389238403
+XGB | B (default),target_ndvi_may_plus_2y,6,0.05028571197579514
+XGB | B (default),target_ndvi_may_plus_2y,10,0.052834326043077785
+XGB | B (default),target_ndvi_may_plus_4y,1,0.04210533058639752
+XGB | B (default),target_ndvi_may_plus_4y,2,0.044540475817928624
+XGB | B (default),target_ndvi_may_plus_4y,6,0.0472047060198977
+XGB | B (default),target_ndvi_may_plus_4y,10,0.04899702164721017
+Dummy (mean),target_ndvi_may_0,1,0.0853034384292316
+LR | A,target_ndvi_may_0,1,0.0605053403142662
+LR | B,target_ndvi_may_0,1,0.0381569859479671
+LR | C,target_ndvi_may_0,1,0.0397843340019322
+Dummy (mean),target_ndvi_may_plus_2y,1,0.0986518106205287
+LR | A,target_ndvi_may_plus_2y,1,0.0753951168745783
+LR | B,target_ndvi_may_plus_2y,1,0.0525199472262043
+LR | C,target_ndvi_may_plus_2y,1,0.0546606562796949
+Dummy (mean),target_ndvi_may_plus_4y,1,0.1027475976931752
+LR | A,target_ndvi_may_plus_4y,1,0.076570622570131
+LR | B,target_ndvi_may_plus_4y,1,0.0483309416787403
+LR | C,target_ndvi_may_plus_4y,1,0.0517906787220999
+Dummy (mean),target_ndvi_may_0,2,0.0852800771024092
+LR | A,target_ndvi_may_0,2,0.0610762045514638
+LR | B,target_ndvi_may_0,2,0.0391156522873029
+LR | C,target_ndvi_may_0,2,0.0401332614253665
+Dummy (mean),target_ndvi_may_plus_2y,2,0.0986417167491968
+LR | A,target_ndvi_may_plus_2y,2,0.0758444932700016
+LR | B,target_ndvi_may_plus_2y,2,0.0537447302228572
+LR | C,target_ndvi_may_plus_2y,2,0.0553919641278302
+Dummy (mean),target_ndvi_may_plus_4y,2,0.1027639884323552
+LR | A,target_ndvi_may_plus_4y,2,0.0771013191007928
+LR | B,target_ndvi_may_plus_4y,2,0.0490433190752275
+LR | C,target_ndvi_may_plus_4y,2,0.0524336513867164
+Dummy (mean),target_ndvi_may_0,6,0.085930132318667
+LR | A,target_ndvi_may_0,6,0.0626363203199613
+LR | B,target_ndvi_may_0,6,0.04087073720089
+LR | C,target_ndvi_may_0,6,0.0415094377397009
+Dummy (mean),target_ndvi_may_plus_2y,6,0.0992079188273462
+LR | A,target_ndvi_may_plus_2y,6,0.0771083594899597
+LR | B,target_ndvi_may_plus_2y,6,0.0592978759221957
+LR | C,target_ndvi_may_plus_2y,6,0.0585068100307534
+Dummy (mean),target_ndvi_may_plus_4y,6,0.1026312998328977
+LR | A,target_ndvi_may_plus_4y,6,0.0783210263351073
+LR | B,target_ndvi_may_plus_4y,6,0.0528288383636095
+LR | C,target_ndvi_may_plus_4y,6,0.0547377224822089
+Dummy (mean),target_ndvi_may_0,10,0.0844518644491208
+LR | A,target_ndvi_may_0,10,0.0623102436384078
+LR | B,target_ndvi_may_0,10,0.0412042110657432
+LR | C,target_ndvi_may_0,10,0.0416756673990893
+Dummy (mean),target_ndvi_may_plus_2y,10,0.0970509374310359
+LR | A,target_ndvi_may_plus_2y,10,0.0801584170831188
+LR | B,target_ndvi_may_plus_2y,10,0.0586441228196631
+LR | C,target_ndvi_may_plus_2y,10,0.0583856644758785
+Dummy (mean),target_ndvi_may_plus_4y,10,0.1008737388768573
+LR | A,target_ndvi_may_plus_4y,10,0.0773797603777696
+LR | B,target_ndvi_may_plus_4y,10,0.0517561823097209
+LR | C,target_ndvi_may_plus_4y,10,0.0545700314205348

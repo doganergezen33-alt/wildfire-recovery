@@ -1,0 +1,6 @@
+fire_id,window,start,end_exclusive,role
+turkey_2021_51485,prefire,2021-06-29,2021-07-29,input
+turkey_2021_51485,postfire_early,2021-08-01,2021-08-31,input
+turkey_2021_51485,may_0,2022-05-01,2022-06-01,target
+turkey_2021_51485,may_plus_2y,2024-05-01,2024-06-01,target
+turkey_2021_51485,may_plus_4y,2026-05-01,2026-06-01,target

@@ -1,0 +1,5 @@
+variant,RMSE target_ndvi_may_0,beats common f target_ndvi_may_0,beats XGB|B tuned target_ndvi_may_0,RMSE target_ndvi_may_plus_2y,beats common f target_ndvi_may_plus_2y,beats XGB|B tuned target_ndvi_may_plus_2y,RMSE target_ndvi_may_plus_4y,beats common f target_ndvi_may_plus_4y,beats XGB|B tuned target_ndvi_may_plus_4y
+RF_common,0.098,,1,0.106,,1,0.115,,2
+RF_fire,0.102,10.0,0,0.095,11.0,2,0.097,10.0,1
+RF_cell_A,0.079,12.0,1,0.087,10.0,2,0.089,10.0,1
+RF_cell_B,0.055,15.0,7,0.073,13.0,7,0.072,14.0,4

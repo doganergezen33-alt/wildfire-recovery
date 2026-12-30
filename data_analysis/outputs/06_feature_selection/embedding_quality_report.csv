@@ -1,0 +1,9 @@
+check,passed,detail
+64 embedding dimensions A00-A63 present,True,64 columns
+"no duplicate (effis_id, cell_id)",True,
+empty embeddings occur only in cells without burned-area pixels (already excluded),True,"6 empty embedding rows, all in cells with aoi_pixels == 0"
+no missing embedding values in cells with pixels,True,0 missing in 2075 cells
+no infinite values in cells with pixels,True,
+every master cell has an embedding,True,2084 embedding rows vs 2084 master rows
+embedding year is the year BEFORE the fire (no temporal leakage; files that record the year),True,50667: [2020] (fire 2021); 51232: [2020] (fire 2021); 51240: [2020] (fire 2021); 51485: [2020] (fire 2021); 51503: [2020] (fire 2021); 51509: [2020] (fire 2021); 51519: [2020] (fire 2021); 51797: [2020] (fire 2021); 51931: [2020] (fire 2021); 51935: [2020] (fire 2021); 51941: [2020] (fire 2021); 51942: [2020] (fire 2021); 51979: [2020] (fire 2021); 52221: [2020] (fire 2021); 52429: [2020] (fire 2021); year not recorded in the file for 0 fires
+cell coverage >= 0.8 in cells with pixels (notebook 03b threshold; files that record coverage),True,2075 cells with recorded coverage

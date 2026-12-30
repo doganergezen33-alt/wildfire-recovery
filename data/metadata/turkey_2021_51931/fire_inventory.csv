@@ -1,0 +1,2 @@
+fire_id,effis_id,source_dataset,area_ha_effis,start,end_effis,date_source,prediction_cutoff,marmaris_district_fraction,geometry_path
+turkey_2021_51931,51931,EFFIS GeoDataFrame,54769.0,2021-07-28,2021-08-06,EFFIS FIREDATE / FINALDATE,2021-09-05,0.0,data/raw/fires/turkey_2021_51931.geojson

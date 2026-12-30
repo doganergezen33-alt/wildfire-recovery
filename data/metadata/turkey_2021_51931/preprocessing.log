@@ -1,0 +1,144 @@
+turkey_2021_51931 EPSG:32636 (1750, 2000) | EFFIS pixels in the 20 m grid: 1368733
+quality_status  signal_ok
+window                   
+prefire                13
+postfire_early         12
+may_0                  24
+may_plus_2y            12
+may_plus_4y            18
+1/79  may_0  20220501T083611_20220501T084314_T36SUF
+2/79  may_0  20220501T083611_20220501T084314_T36SUG
+3/79  may_0  20220506T083559_20220506T083708_T36SUF
+4/79  may_0  20220506T083559_20220506T083708_T36SUG
+5/79  may_0  20220506T083559_20220506T084949_T36SUF
+6/79  may_0  20220506T083559_20220506T084949_T36SUG
+7/79  may_0  20220511T083601_20220511T084313_T36SUF
+8/79  may_0  20220511T083601_20220511T084313_T36SUG
+9/79  may_0  20220511T083601_20220511T084957_T36SUF
+10/79  may_0  20220511T083601_20220511T084957_T36SUG
+11/79  may_0  20220516T083559_20220516T083715_T36SUF
+12/79  may_0  20220516T083559_20220516T083715_T36SUG
+13/79  may_0  20220516T083559_20220516T084956_T36SUF
+14/79  may_0  20220516T083559_20220516T084956_T36SUG
+15/79  may_0  20220521T083611_20220521T083754_T36SUF
+16/79  may_0  20220521T083611_20220521T083754_T36SUG
+17/79  may_0  20220521T083611_20220521T084959_T36SUF
+18/79  may_0  20220521T083611_20220521T084959_T36SUG
+19/79  may_0  20220526T083559_20220526T083712_T36SUF
+20/79  may_0  20220526T083559_20220526T083712_T36SUG
+21/79  may_0  20220526T083559_20220526T084953_T36SUF
+22/79  may_0  20220526T083559_20220526T084953_T36SUG
+23/79  may_0  20220531T083611_20220531T084542_T36SUF
+24/79  may_0  20220531T083611_20220531T084542_T36SUG
+25/79  may_plus_2y  20240505T083559_20240505T083754_T36SUF
+26/79  may_plus_2y  20240505T083559_20240505T083754_T36SUG
+27/79  may_plus_2y  20240510T083601_20240510T083844_T36SUF
+28/79  may_plus_2y  20240510T083601_20240510T083844_T36SUG
+29/79  may_plus_2y  20240515T083559_20240515T084947_T36SUF
+30/79  may_plus_2y  20240515T083559_20240515T084947_T36SUG
+31/79  may_plus_2y  20240520T083601_20240520T084653_T36SUF
+32/79  may_plus_2y  20240520T083601_20240520T084653_T36SUG
+33/79  may_plus_2y  20240525T083559_20240525T084855_T36SUF
+34/79  may_plus_2y  20240525T083559_20240525T084855_T36SUG
+35/79  may_plus_2y  20240530T083601_20240530T084706_T36SUF
+36/79  may_plus_2y  20240530T083601_20240530T084706_T36SUG
+37/79  may_plus_4y  20260502T084501_20260502T084513_T36SUF
+38/79  may_plus_4y  20260502T084501_20260502T084513_T36SUG
+39/79  may_plus_4y  20260505T083559_20260505T084519_T36SUF
+40/79  may_plus_4y  20260505T083559_20260505T084519_T36SUG
+41/79  may_plus_4y  20260510T083601_20260510T084001_T36SUF
+42/79  may_plus_4y  20260510T083601_20260510T084001_T36SUG
+43/79  may_plus_4y  20260512T083741_20260512T084550_T36SUF
+44/79  may_plus_4y  20260512T083741_20260512T084550_T36SUG
+45/79  may_plus_4y  20260515T083559_20260515T084514_T36SUF
+46/79  may_plus_4y  20260515T083559_20260515T084514_T36SUG
+47/79  may_plus_4y  20260520T083601_20260520T084434_T36SUF
+48/79  may_plus_4y  20260520T083601_20260520T084434_T36SUG
+49/79  may_plus_4y  20260522T084501_20260522T084457_T36SUF
+50/79  may_plus_4y  20260522T084501_20260522T084457_T36SUG
+51/79  may_plus_4y  20260525T083559_20260525T084502_T36SUF
+52/79  may_plus_4y  20260525T083559_20260525T084502_T36SUG
+53/79  may_plus_4y  20260530T083601_20260530T084421_T36SUF
+54/79  may_plus_4y  20260530T083601_20260530T084421_T36SUG
+55/79  postfire_early  20210809T083559_20210809T083843_T36SUF
+56/79  postfire_early  20210809T083559_20210809T083843_T36SUG
+57/79  postfire_early  20210814T083601_20210814T084312_T36SUF
+58/79  postfire_early  20210814T083601_20210814T084312_T36SUG
+59/79  postfire_early  20210819T083559_20210819T084348_T36SUF
+60/79  postfire_early  20210819T083559_20210819T084348_T36SUG
+61/79  postfire_early  20210824T083601_20210824T083602_T36SUF
+62/79  postfire_early  20210824T083601_20210824T083602_T36SUG
+63/79  postfire_early  20210829T083559_20210829T084111_T36SUF
+64/79  postfire_early  20210829T083559_20210829T084111_T36SUG
+65/79  postfire_early  20210903T083601_20210903T084911_T36SUF
+66/79  postfire_early  20210903T083601_20210903T084911_T36SUG
+67/79  prefire  20210630T083559_20210630T084430_T36SUF
+68/79  prefire  20210630T083559_20210630T084430_T36SUG
+69/79  prefire  20210705T083601_20210705T084952_T36SUF
+70/79  prefire  20210705T083601_20210705T084952_T36SUG
+71/79  prefire  20210710T083559_20210710T083718_T36SUF
+72/79  prefire  20210710T083559_20210710T083718_T36SUG
+73/79  prefire  20210710T083559_20210710T084959_T36SUF
+74/79  prefire  20210715T083601_20210715T084312_T36SUF
+75/79  prefire  20210715T083601_20210715T084312_T36SUG
+76/79  prefire  20210720T083559_20210720T084434_T36SUF
+77/79  prefire  20210720T083559_20210720T084434_T36SUG
+78/79  prefire  20210725T083601_20210725T084120_T36SUF
+79/79  prefire  20210725T083601_20210725T084120_T36SUG
+  window  ... nbr_valid_common_px
+0  may_0  ...             1191458
+1  may_0  ...              353568
+2  may_0  ...              337852
+3  may_0  ...              356372
+4  may_0  ...             1187805
+
+[5 rows x 10 columns]
+           window  inventoried  ...  distinct_utc_days  ndvi_coverage_pct
+0         prefire           13  ...                  6          99.999927
+1  postfire_early           12  ...                  6          99.995763
+2           may_0           24  ...                  7         100.000000
+3     may_plus_2y           12  ...                  6         100.000000
+4     may_plus_4y           18  ...                  9         100.000000
+
+[5 rows x 5 columns]
+03_data_preprocessing_complete.ipynb, cell 12:26: UserWarning: FigureCanvasAgg is non-interactive, and thus cannot be shown
+                 days  ...  negative_precip_days
+climate_cell_id        ...                      
+c2113_r530        130  ...                     0
+c2113_r531        130  ...                     0
+c2114_r529        130  ...                     0
+c2114_r530        130  ...                     0
+c2114_r531        130  ...                     0
+c2114_r532        130  ...                     0
+c2115_r529        130  ...                     0
+c2115_r530        130  ...                     0
+c2115_r531        130  ...                     0
+c2115_r532        130  ...                     0
+c2116_r530        130  ...                     0
+c2116_r531        130  ...                     0
+c2116_r532        130  ...                     0
+c2117_r531        130  ...                     0
+c2117_r532        130  ...                     0
+
+[15 rows x 4 columns]
+             fire_id  ...  target_ndvi_may_plus_4y_coverage
+0  turkey_2021_51931  ...                               1.0
+1  turkey_2021_51931  ...                               1.0
+2  turkey_2021_51931  ...                               1.0
+3  turkey_2021_51931  ...                               1.0
+4  turkey_2021_51931  ...                               1.0
+
+[5 rows x 13 columns]
+691 clipped cells | /home/theduck/Desktop/university_materials/year_3/semester_1/AID202/group_project/wildfire_recovery_ml/wildfire_recovery/data/processed/tables/turkey_2021_51931
+             fire_id  effis_id  ... rain_mm_after_30d  prediction_cutoff
+0  turkey_2021_51931     51931  ...         10.965374         2021-09-05
+1  turkey_2021_51931     51931  ...         10.965374         2021-09-05
+2  turkey_2021_51931     51931  ...         10.965374         2021-09-05
+3  turkey_2021_51931     51931  ...          9.069877         2021-09-05
+4  turkey_2021_51931     51931  ...          8.907792         2021-09-05
+
+[5 rows x 34 columns]
+target_ndvi_may_0          689
+target_ndvi_may_plus_2y    689
+target_ndvi_may_plus_4y    689
+Name: cells_with_label, dtype: int64

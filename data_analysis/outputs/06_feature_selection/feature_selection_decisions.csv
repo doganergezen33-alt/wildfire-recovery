@@ -1,0 +1,16 @@
+feature,decision,group,reason
+aoi_pixels,drop,geometry,pixel count of the same area (r = 1.000 with fraction_inside; redundant)
+area_inside_ha,drop,geometry,exactly 100 x fraction_inside (redundant)
+fraction_inside,keep,geometry,share of the 1 km cell inside the perimeter; known at prediction time; captures edge effects and mixed cells; low correlation with every other feature
+prefire_ndvi,keep,spectral,pre-fire greenness; most consistent positive relation with May +2y/+4y NDVI inside every fire
+prefire_nbr,keep,spectral,pre-fire NIR-SWIR index (moisture / canopy); r ~ 0.93 with prefire_ndvi but distinct physical information; VIF accepted
+postfire_early_ndvi,keep,spectral,vegetation state right after the fire; strongest predictor of May 0 inside every fire
+postfire_early_nbr,drop,spectral,exact linear combination: prefire_nbr - dnbr (redundant with kept columns)
+dnbr,keep,spectral,standard burn-severity index (required NBR/dNBR predictor); strong relation with May 0
+ndvi_drop,drop,spectral,exact linear combination: prefire_ndvi - postfire_early_ndvi (redundant)
+temp_C_before_90d,keep,climate,selected by the fold-wise climate rule (A4) in every training fold; VIF <= 2.0
+rain_mm_before_90d,keep,climate,selected by the fold-wise climate rule (A4) in every training fold; VIF <= 3.2
+temp_C_before_30d,drop,climate,climate is nearly constant within fires (few independent fire-level values); not selected in every training fold by the fold-wise rule (A4): lower priority or |r| >= 0.8 with a kept climate variable
+rain_mm_before_30d,drop,climate,climate is nearly constant within fires (few independent fire-level values); not selected in every training fold by the fold-wise rule (A4): lower priority or |r| >= 0.8 with a kept climate variable
+temp_C_after_30d,drop,climate,climate is nearly constant within fires (few independent fire-level values); not selected in every training fold by the fold-wise rule (A4): lower priority or |r| >= 0.8 with a kept climate variable
+rain_mm_after_30d,keep,climate,selected by the fold-wise climate rule (A4) in every training fold; VIF <= 2.9

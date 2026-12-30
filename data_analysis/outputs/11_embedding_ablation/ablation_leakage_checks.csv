@@ -1,0 +1,5 @@
+check,times_passed
+LOFO: test fire absent from training,675
+each cell predicted exactly once per target,15
+no cell in both train and test,675
+train and test rows disjoint,675

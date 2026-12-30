@@ -1,0 +1,109 @@
+contrast,meaning,family,target,mean_RMSE_difference,relative_change_pct,folds_first_better
+B − A,embeddings added to the original predictors,LR,target_ndvi_may_0,-0.024197358331512688,-31.910481597471065,15
+B − A,embeddings added to the original predictors,LR,target_ndvi_may_plus_2y,-0.005131623505252817,-6.380433130606797,9
+B − A,embeddings added to the original predictors,LR,target_ndvi_may_plus_4y,-0.02372503752191126,-26.93609142040364,13
+B − A,embeddings added to the original predictors,RF,target_ndvi_may_0,-0.016422455439728523,-21.638596325663176,15
+B − A,embeddings added to the original predictors,RF,target_ndvi_may_plus_2y,-0.012077981869444764,-14.427557645654947,12
+B − A,embeddings added to the original predictors,RF,target_ndvi_may_plus_4y,-0.022697909881759112,-25.749537544179617,14
+B − A,embeddings added to the original predictors,XGB,target_ndvi_may_0,-0.023801092652351443,-30.710285485653568,15
+B − A,embeddings added to the original predictors,XGB,target_ndvi_may_plus_2y,-0.01842915451039128,-21.867723150919982,13
+B − A,embeddings added to the original predictors,XGB,target_ndvi_may_plus_4y,-0.029810337949967982,-33.39294981092952,15
+C − A,embedding PCs added to the original predictors,LR,target_ndvi_may_0,-0.022193547430759443,-29.26793814304676,15
+C − A,embedding PCs added to the original predictors,LR,target_ndvi_may_plus_2y,-0.004760622727760905,-5.919147214021681,11
+C − A,embedding PCs added to the original predictors,LR,target_ndvi_may_plus_4y,-0.01835794507538124,-20.842592404101797,12
+C − A,embedding PCs added to the original predictors,RF,target_ndvi_may_0,-0.012869100894821038,-16.956616527855015,15
+C − A,embedding PCs added to the original predictors,RF,target_ndvi_may_plus_2y,-0.014492027117461535,-17.311216302494977,14
+C − A,embedding PCs added to the original predictors,RF,target_ndvi_may_plus_4y,-0.02250052237695115,-25.525612213949575,15
+C − A,embedding PCs added to the original predictors,XGB,target_ndvi_may_0,-0.021478961771960448,-27.714065803074668,14
+C − A,embedding PCs added to the original predictors,XGB,target_ndvi_may_plus_2y,-0.01869749818300903,-22.186135215824933,13
+C − A,embedding PCs added to the original predictors,XGB,target_ndvi_may_plus_4y,-0.03025177229278976,-33.887435813718504,14
+C − B,PCA compression of the embeddings,LR,target_ndvi_may_0,0.002003810900753247,3.880984204943597,4
+C − B,PCA compression of the embeddings,LR,target_ndvi_may_plus_2y,0.00037100077749191115,0.4927238311502194,8
+C − B,PCA compression of the embeddings,LR,target_ndvi_may_plus_4y,0.005367092446530027,8.339957627182704,7
+C − B,PCA compression of the embeddings,RF,target_ndvi_may_0,0.0035533545449074823,5.974854428675188,6
+C − B,PCA compression of the embeddings,RF,target_ndvi_may_plus_2y,-0.002414045248016765,-3.369844984556064,10
+C − B,PCA compression of the embeddings,RF,target_ndvi_may_plus_4y,0.0001973875048079656,0.3015810579809915,7
+C − B,PCA compression of the embeddings,XGB,target_ndvi_may_0,0.0023221308803910005,4.324191120687248,6
+C − B,PCA compression of the embeddings,XGB,target_ndvi_may_plus_2y,-0.0002683436726177546,-0.4075294842872672,7
+C − B,PCA compression of the embeddings,XGB,target_ndvi_may_plus_4y,-0.0004414343428217791,-0.7423928869171283,9
+E − A,embeddings instead of the original predictors,LR,target_ndvi_may_0,-0.0020207317992810728,-2.664858039912829,7
+E − A,embeddings instead of the original predictors,LR,target_ndvi_may_plus_2y,-0.0003093535065420631,-0.38463643332172387,9
+E − A,embeddings instead of the original predictors,LR,target_ndvi_may_plus_4y,-0.024761980891478026,-28.113379396223944,12
+E − A,embeddings instead of the original predictors,RF,target_ndvi_may_0,0.0022507032498854294,2.965577178873691,5
+E − A,embeddings instead of the original predictors,RF,target_ndvi_may_plus_2y,0.0031600814715154546,3.7748241459606735,8
+E − A,embeddings instead of the original predictors,RF,target_ndvi_may_plus_4y,-0.014527987534849107,-16.481207407145554,10
+E − A,embeddings instead of the original predictors,XGB,target_ndvi_may_0,-0.0022592229335423116,-2.915050257491669,6
+E − A,embeddings instead of the original predictors,XGB,target_ndvi_may_plus_2y,-0.0012516643768651367,-1.485203787060465,8
+E − A,embeddings instead of the original predictors,XGB,target_ndvi_may_plus_4y,-0.021350549182503797,-23.916462083848916,10
+E_pca − E,PCA when embeddings are used alone,LR,target_ndvi_may_0,0.0005165450458337985,0.6998483399453727,9
+E_pca − E,PCA when embeddings are used alone,LR,target_ndvi_may_plus_2y,-0.002376964671011201,-2.96682396336496,9
+E_pca − E,PCA when embeddings are used alone,LR,target_ndvi_may_plus_4y,0.0018963012822979205,2.994931821367953,7
+E_pca − E,PCA when embeddings are used alone,RF,target_ndvi_may_0,-0.002092152869375862,-2.677271094057145,10
+E_pca − E,PCA when embeddings are used alone,RF,target_ndvi_may_plus_2y,-0.0073860500081321485,-8.501952662097132,13
+E_pca − E,PCA when embeddings are used alone,RF,target_ndvi_may_plus_4y,0.0007867827901057972,1.068696065987762,8
+E_pca − E,PCA when embeddings are used alone,XGB,target_ndvi_may_0,-0.00021467410600135248,-0.28530850072884045,7
+E_pca − E,PCA when embeddings are used alone,XGB,target_ndvi_may_plus_2y,-0.008542689445384244,-10.289429862268856,14
+E_pca − E,PCA when embeddings are used alone,XGB,target_ndvi_may_plus_4y,-0.0009429183346436503,-1.3882614574647751,10
+A − A_no_climate,climate added (no embeddings),LR,target_ndvi_may_0,-0.004062142713330919,-5.084605213918868,7
+A − A_no_climate,climate added (no embeddings),LR,target_ndvi_may_plus_2y,-0.014583239725186263,-15.349041809150254,9
+A − A_no_climate,climate added (no embeddings),LR,target_ndvi_may_plus_4y,-0.007447191952107502,-7.79596936316103,10
+A − A_no_climate,climate added (no embeddings),RF,target_ndvi_may_0,-0.004439832937194034,-5.526709816800365,7
+A − A_no_climate,climate added (no embeddings),RF,target_ndvi_may_plus_2y,-0.012263060662608218,-12.77698580134603,9
+A − A_no_climate,climate added (no embeddings),RF,target_ndvi_may_plus_4y,-0.013067040593393602,-12.9100739065933,11
+A − A_no_climate,climate added (no embeddings),XGB,target_ndvi_may_0,-0.00507310535742153,-6.143623911884528,9
+A − A_no_climate,climate added (no embeddings),XGB,target_ndvi_may_plus_2y,-0.015100273113865954,-15.195110146680369,10
+A − A_no_climate,climate added (no embeddings),XGB,target_ndvi_may_plus_4y,-0.014168745409506033,-13.697536729050386,12
+B − B_no_climate,climate added (with embeddings),LR,target_ndvi_may_0,-0.001598405007594835,-3.0028319396705676,10
+B − B_no_climate,climate added (with embeddings),LR,target_ndvi_may_plus_2y,0.00119392710199969,1.6111950466398852,6
+B − B_no_climate,climate added (with embeddings),LR,target_ndvi_may_plus_4y,0.0014208527885050453,2.2577193468600107,11
+B − B_no_climate,climate added (with embeddings),RF,target_ndvi_may_0,-1.8093760774894516e-05,-0.03041483887495844,9
+B − B_no_climate,climate added (with embeddings),RF,target_ndvi_may_plus_2y,-0.0042541455219213395,-5.605612000331326,11
+B − B_no_climate,climate added (with embeddings),RF,target_ndvi_may_plus_4y,-0.004006366082242145,-5.768102511447321,12
+B − B_no_climate,climate added (with embeddings),XGB,target_ndvi_may_0,-0.0010204945233367347,-1.8648902467970925,9
+B − B_no_climate,climate added (with embeddings),XGB,target_ndvi_may_plus_2y,-0.005754069106323566,-8.036351804109762,10
+B − B_no_climate,climate added (with embeddings),XGB,target_ndvi_may_plus_4y,-0.005010038471124139,-7.770989045576276,10
+B_no_climate − A_no_climate,embeddings added (no climate),LR,target_ndvi_may_0,-0.02666109603724877,-33.37183291835355,15
+B_no_climate − A_no_climate,embeddings added (no climate),LR,target_ndvi_may_plus_2y,-0.020908790332438768,-22.006762765964215,12
+B_no_climate − A_no_climate,embeddings added (no climate),LR,target_ndvi_may_plus_4y,-0.03259308226252382,-34.11952752174139,15
+B_no_climate − A_no_climate,embeddings added (no climate),RF,target_ndvi_may_0,-0.02084419461614766,-25.946880578161274,15
+B_no_climate − A_no_climate,embeddings added (no climate),RF,target_ndvi_may_plus_2y,-0.02008689701013164,-20.928706540131017,14
+B_no_climate − A_no_climate,embeddings added (no climate),RF,target_ndvi_may_plus_4y,-0.031758584392910565,-31.377087164521814,14
+B_no_climate − A_no_climate,embeddings added (no climate),XGB,target_ndvi_may_0,-0.02785370348643624,-33.7313473144162,15
+B_no_climate − A_no_climate,embeddings added (no climate),XGB,target_ndvi_may_plus_2y,-0.027775358517933668,-27.949801229488244,14
+B_no_climate − A_no_climate,embeddings added (no climate),XGB,target_ndvi_may_plus_4y,-0.03896904488834988,-37.67305489842907,14
+B − B_shuffled,real vs globally shuffled embeddings,LR,target_ndvi_may_0,-0.025528018185231326,-33.084723925057766,15
+B − B_shuffled,real vs globally shuffled embeddings,LR,target_ndvi_may_plus_2y,-0.006642839006589863,-8.107081177860668,11
+B − B_shuffled,real vs globally shuffled embeddings,LR,target_ndvi_may_plus_4y,-0.025824977302366468,-28.637484494319576,13
+B − B_shuffled,real vs globally shuffled embeddings,RF,target_ndvi_may_0,-0.01705231077091972,-22.283573912846936,15
+B − B_shuffled,real vs globally shuffled embeddings,RF,target_ndvi_may_plus_2y,-0.013602303622936896,-15.95784251843303,13
+B − B_shuffled,real vs globally shuffled embeddings,RF,target_ndvi_may_plus_4y,-0.023967948562167773,-26.80413581987112,14
+B − B_shuffled,real vs globally shuffled embeddings,XGB,target_ndvi_may_0,-0.02444539904642342,-31.28157023064182,15
+B − B_shuffled,real vs globally shuffled embeddings,XGB,target_ndvi_may_plus_2y,-0.0178405391699888,-21.31817703118047,15
+B − B_shuffled,real vs globally shuffled embeddings,XGB,target_ndvi_may_plus_4y,-0.029718541884976413,-33.3243885245812,14
+B_shuffled − A,64 shuffled columns vs none (dimension effect),LR,target_ndvi_may_0,0.0013306598537186378,1.7548195217361002,2
+B_shuffled − A,64 shuffled columns vs none (dimension effect),LR,target_ndvi_may_plus_2y,0.0015112155013370478,1.8789783471736639,3
+B_shuffled − A,64 shuffled columns vs none (dimension effect),LR,target_ndvi_may_plus_4y,0.0020999397804551973,2.3841551294257677,2
+B_shuffled − A,64 shuffled columns vs none (dimension effect),RF,target_ndvi_may_0,0.0006298553311911985,0.8299115382126153,5
+B_shuffled − A,64 shuffled columns vs none (dimension effect),RF,target_ndvi_may_plus_2y,0.00152432175349213,1.82085386505424,9
+B_shuffled − A,64 shuffled columns vs none (dimension effect),RF,target_ndvi_may_plus_4y,0.0012700386804086587,1.4407894318949768,5
+B_shuffled − A,64 shuffled columns vs none (dimension effect),XGB,target_ndvi_may_0,0.0006443063940719825,0.831341383826248,8
+B_shuffled − A,64 shuffled columns vs none (dimension effect),XGB,target_ndvi_may_plus_2y,-0.0005886153404024745,-0.6984410109019455,9
+B_shuffled − A,64 shuffled columns vs none (dimension effect),XGB,target_ndvi_may_plus_4y,-9.179606499156722e-05,-0.10282813285273479,9
+B − B_shuffled_within_fire,cell-level embedding information,LR,target_ndvi_may_0,-0.0187417345592396,-26.631901978573012,15
+B − B_shuffled_within_fire,cell-level embedding information,LR,target_ndvi_may_plus_2y,-0.007508110991155741,-9.067329118588482,11
+B − B_shuffled_within_fire,cell-level embedding information,LR,target_ndvi_may_plus_4y,-0.02700973686885125,-29.562878627018762,14
+B − B_shuffled_within_fire,cell-level embedding information,RF,target_ndvi_may_0,-0.015467302814188523,-20.639824258964172,15
+B − B_shuffled_within_fire,cell-level embedding information,RF,target_ndvi_may_plus_2y,-0.010364897261103987,-12.639874661421885,13
+B − B_shuffled_within_fire,cell-level embedding information,RF,target_ndvi_may_plus_4y,-0.02197018840553413,-25.13145259960833,14
+B − B_shuffled_within_fire,cell-level embedding information,XGB,target_ndvi_may_0,-0.023679452459613518,-30.60136363911148,15
+B − B_shuffled_within_fire,cell-level embedding information,XGB,target_ndvi_may_plus_2y,-0.015713629374016453,-19.26632575596144,15
+B − B_shuffled_within_fire,cell-level embedding information,XGB,target_ndvi_may_plus_4y,-0.02891982743662149,-32.72182836543601,15
+B_shuffled_within_fire − A,fire-level (regional) embedding information,LR,target_ndvi_may_0,-0.005455623772273089,-7.194652391501896,9
+B_shuffled_within_fire − A,fire-level (regional) embedding information,LR,target_ndvi_may_plus_2y,0.002376487485902925,2.9548191666840626,6
+B_shuffled_within_fire − A,fire-level (regional) embedding information,LR,target_ndvi_may_plus_4y,0.003284699346939979,3.7292654149019784,5
+B_shuffled_within_fire − A,fire-level (regional) embedding information,RF,target_ndvi_may_0,-0.0009551526255399951,-1.2585305631859238,9
+B_shuffled_within_fire − A,fire-level (regional) embedding information,RF,target_ndvi_may_plus_2y,-0.0017130846083407791,-2.0463374763996907,9
+B_shuffled_within_fire − A,fire-level (regional) embedding information,RF,target_ndvi_may_plus_4y,-0.0007277214762249869,-0.8255602199222786,8
+B_shuffled_within_fire − A,fire-level (regional) embedding information,XGB,target_ndvi_may_0,-0.00012164019273791978,-0.15695098960687331,7
+B_shuffled_within_fire − A,fire-level (regional) embedding information,XGB,target_ndvi_may_plus_2y,-0.002715525136374825,-3.2221962140545384,9
+B_shuffled_within_fire − A,fire-level (regional) embedding information,XGB,target_ndvi_may_plus_4y,-0.0008905105133464884,-0.9975322295303369,8

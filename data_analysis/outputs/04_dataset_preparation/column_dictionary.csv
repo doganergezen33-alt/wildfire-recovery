@@ -1,0 +1,63 @@
+column,role,available_at_prediction_time,description
+fire_id,identifier,True,Project fire identifier (mugla_2021_<EFFIS id>)
+effis_id,identifier,True,EFFIS burned-area event id
+cell_id,identifier,True,1 km analysis cell: <EPSG>_<xmin>_<ymin> (unique only within a fire)
+fire_cell_id,identifier,True,"Composite key <effis_id>_<cell_id>, unique across fires"
+grid_row,spatial_metadata,True,Row index of the cell in the fire's local grid
+grid_col,spatial_metadata,True,Column index in the fire's local grid
+cell_x_m,spatial_metadata,True,"Cell-centre easting, UTM zone of the fire (m)"
+cell_y_m,spatial_metadata,True,"Cell-centre northing, UTM zone of the fire (m)"
+prediction_cutoff,fire_metadata,True,Last day of the input windows (same for all cells of a fire)
+aoi_pixels,predictor_candidate,True,Number of 20 m pixels of the cell inside the EFFIS perimeter
+area_inside_ha,predictor_candidate,True,Area of the cell inside the EFFIS perimeter (ha)
+fraction_inside,predictor_candidate,True,Fraction of the 1 km cell inside the EFFIS perimeter
+prefire_ndvi,predictor_candidate,True,"Mean NDVI, 30 days before the fire"
+prefire_nbr,predictor_candidate,True,"Mean NBR, 30 days before the fire"
+postfire_early_ndvi,predictor_candidate,True,"Mean NDVI, 30 days after the fire"
+postfire_early_nbr,predictor_candidate,True,"Mean NBR, 30 days after the fire"
+dnbr,predictor_candidate,True,Mean dNBR = prefire NBR - early postfire NBR (burn severity)
+ndvi_drop,predictor_candidate,True,Mean NDVI drop = prefire NDVI - early postfire NDVI
+temp_C_before_90d,predictor_candidate,True,"Mean 2 m air temperature, 90 days before the fire (°C)"
+rain_mm_before_90d,predictor_candidate,True,"Total precipitation, 90 days before the fire (mm)"
+temp_C_before_30d,predictor_candidate,True,"Mean 2 m air temperature, 30 days before the fire (°C)"
+rain_mm_before_30d,predictor_candidate,True,"Total precipitation, 30 days before the fire (mm)"
+temp_C_after_30d,predictor_candidate,True,"Mean 2 m air temperature, 30 days after the fire (°C)"
+rain_mm_after_30d,predictor_candidate,True,"Total precipitation, 30 days after the fire (mm)"
+prefire_ndvi_valid_px,quality_metadata,True,Quality: prefire ndvi valid px
+prefire_ndvi_coverage,quality_metadata,True,Quality: prefire ndvi coverage
+prefire_nbr_valid_px,quality_metadata,True,Quality: prefire nbr valid px
+prefire_nbr_coverage,quality_metadata,True,Quality: prefire nbr coverage
+postfire_early_ndvi_valid_px,quality_metadata,True,Quality: postfire early ndvi valid px
+postfire_early_ndvi_coverage,quality_metadata,True,Quality: postfire early ndvi coverage
+postfire_early_nbr_valid_px,quality_metadata,True,Quality: postfire early nbr valid px
+postfire_early_nbr_coverage,quality_metadata,True,Quality: postfire early nbr coverage
+dnbr_valid_px,quality_metadata,True,Quality: dnbr valid px
+dnbr_coverage,quality_metadata,True,Quality: dnbr coverage
+ndvi_drop_valid_px,quality_metadata,True,Quality: ndvi drop valid px
+ndvi_drop_coverage,quality_metadata,True,Quality: ndvi drop coverage
+climate_area_fraction,quality_metadata,True,Share of the cell covered by ERA5-Land climate cells
+target_ndvi_may_0,target,False,TARGET: mean NDVI in May 2022
+target_ndvi_may_plus_2y,target,False,TARGET: mean NDVI in May 2024
+target_ndvi_may_plus_4y,target,False,TARGET: mean NDVI in May 2026
+target_ndvi_may_0_valid_px,target_quality,False,Quality: target ndvi may 0 valid px
+target_ndvi_may_0_coverage,target_quality,False,Quality: target ndvi may 0 coverage
+target_ndvi_may_plus_2y_valid_px,target_quality,False,Quality: target ndvi may plus 2y valid px
+target_ndvi_may_plus_2y_coverage,target_quality,False,Quality: target ndvi may plus 2y coverage
+target_ndvi_may_plus_4y_valid_px,target_quality,False,Quality: target ndvi may plus 4y valid px
+target_ndvi_may_plus_4y_coverage,target_quality,False,Quality: target ndvi may plus 4y coverage
+has_satellite_inputs,flag,True,Data-quality / sample flag (notebook 04)
+has_climate_inputs,flag,True,Data-quality / sample flag (notebook 04)
+in_modeling_sample,flag,True,Data-quality / sample flag (notebook 04)
+target_available_may_0,flag,True,Data-quality / sample flag (notebook 04)
+target_available_may_plus_2y,flag,True,Data-quality / sample flag (notebook 04)
+target_available_may_plus_4y,flag,True,Data-quality / sample flag (notebook 04)
+n_targets_available,flag,True,Data-quality / sample flag (notebook 04)
+small_cell_flag,flag,True,Data-quality / sample flag (notebook 04)
+exclusion_reason,flag,True,Data-quality / sample flag (notebook 04)
+lofo_fold,partition,True,Validation partition
+spatial_fold_1km,partition,True,Validation partition
+spatial_fold_2km,partition,True,Validation partition
+spatial_fold_6km,partition,True,Validation partition
+spatial_block_id,partition,True,Validation partition
+spatial_fold,partition,True,Validation partition
+spatial_fold_10km,partition,True,Validation partition

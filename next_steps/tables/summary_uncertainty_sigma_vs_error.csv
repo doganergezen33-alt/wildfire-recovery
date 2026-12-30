@@ -1,0 +1,4 @@
+target,spearman_sigma_abs_error,within_fire_spearman_median
+target_ndvi_may_0,0.21,0.28
+target_ndvi_may_plus_2y,0.13,0.08
+target_ndvi_may_plus_4y,0.01,0.11

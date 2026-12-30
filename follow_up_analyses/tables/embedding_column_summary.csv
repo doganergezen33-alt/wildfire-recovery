@@ -1,0 +1,65 @@
+embedding_column,strongest_relation,rho_pooled,r_within_fire,second_relation,rho_second,XGB_B_SHAP_share_%,RF_B_SHAP_share_%,theme,XGB_rank,RF_rank
+A00,tree share,0.602,0.585,elevation,0.598,0.4,0.58,vegetation,57,33
+A01,elevation,0.578,0.527,slope,0.468,1.2,2.15,terrain,20,7
+A02,tree share,-0.546,-0.562,pre-fire NBR,-0.517,0.89,0.38,vegetation,32,42
+A03,temperature (90 days),0.517,0.383,rainfall (90 days),-0.493,0.82,0.45,climate / region,36,37
+A04,rainfall (90 days),0.395,0.15,longitude,0.261,0.38,0.24,unclear,59,56
+A05,slope,-0.76,-0.671,temperature (90 days),0.622,0.39,0.19,terrain,58,62
+A06,tree share,-0.723,-0.754,pre-fire NBR,-0.71,1.62,1.22,vegetation,9,14
+A07,pre-fire NBR,0.644,0.683,pre-fire NDVI,0.64,0.27,0.34,vegetation,64,43
+A08,longitude,-0.508,-0.229,pre-fire NDVI,0.43,2.1,1.76,climate / region,7,11
+A09,shrub share,-0.414,-0.351,latitude,0.378,0.65,0.31,unclear,43,47
+A10,northness,-0.784,-0.825,shrub share,-0.205,1.32,0.25,terrain,17,52
+A11,tree share,0.605,0.617,pre-fire NBR,0.593,0.88,1.0,vegetation,34,20
+A12,elevation,0.642,0.505,temperature (90 days),-0.509,1.52,1.26,terrain,11,13
+A13,tree share,0.57,0.515,shrub share,-0.537,1.06,1.21,vegetation,26,16
+A14,pre-fire NDVI,0.388,0.406,grassland share,-0.32,1.58,2.7,unclear,10,5
+A15,slope,-0.303,-0.261,longitude,-0.284,3.28,3.13,unclear,3,4
+A16,northness,-0.564,-0.633,slope,0.457,0.55,0.16,terrain,48,64
+A17,slope,0.406,0.343,cropland share,-0.39,2.74,1.78,unclear,4,10
+A18,elevation,0.634,0.484,tree share,0.478,0.89,0.78,terrain,32,25
+A19,elevation,-0.476,-0.419,rainfall (90 days),-0.445,0.52,0.24,unclear,51,56
+A20,elevation,0.544,0.563,temperature (90 days),-0.403,2.0,3.18,terrain,8,3
+A21,northness,0.738,0.831,shrub share,0.532,0.76,0.21,terrain,37,61
+A22,slope,-0.507,-0.564,latitude,0.365,0.91,0.66,terrain,30,30
+A23,tree share,-0.599,-0.666,pre-fire NBR,-0.442,0.75,0.54,vegetation,38,35
+A24,northness,-0.455,-0.508,longitude,0.374,2.72,2.35,unclear,5,6
+A25,slope,-0.513,-0.46,temperature (90 days),0.48,0.87,0.33,terrain,35,45
+A26,rainfall (90 days),-0.556,-0.239,elevation,-0.539,1.36,0.78,climate / region,15,25
+A27,slope,-0.736,-0.654,temperature (90 days),0.595,0.52,0.23,terrain,51,59
+A28,slope,-0.691,-0.701,elevation,-0.518,0.66,0.42,terrain,41,39
+A29,northness,-0.467,-0.521,slope,-0.181,1.08,0.51,unclear,24,36
+A30,northness,0.567,0.615,tree share,-0.458,1.28,1.39,terrain,18,12
+A31,elevation,0.614,0.541,cropland share,-0.581,1.41,1.87,terrain,14,9
+A32,tree share,-0.494,-0.51,pre-fire NBR,-0.492,0.72,0.63,unclear,40,31
+A33,elevation,0.51,0.479,cropland share,-0.507,1.12,0.31,terrain,21,47
+A34,elevation,0.664,0.553,tree share,0.572,0.66,0.9,terrain,41,23
+A35,temperature (90 days),0.49,0.186,elevation,-0.394,0.93,0.58,unclear,29,33
+A36,elevation,-0.494,-0.413,shrub share,0.422,1.02,0.84,unclear,27,24
+A37,temperature (90 days),-0.616,-0.402,slope,0.555,0.31,0.17,climate / region,61,63
+A38,tree share,0.633,0.685,pre-fire NDVI,0.606,2.33,1.13,vegetation,6,19
+A39,slope,-0.564,-0.47,elevation,-0.517,1.42,0.6,terrain,13,32
+A40,slope,-0.687,-0.636,elevation,-0.675,1.36,1.17,terrain,15,17
+A41,northness,0.617,0.672,cropland share,-0.364,1.1,0.25,terrain,23,52
+A42,elevation,-0.821,-0.784,temperature (90 days),0.602,3.61,6.37,terrain,1,1
+A43,longitude,-0.419,-0.196,pre-fire NDVI,0.387,1.02,0.95,unclear,27,21
+A44,elevation,-0.585,-0.433,tree share,-0.401,0.56,0.24,terrain,47,56
+A45,slope,0.596,0.508,temperature (90 days),-0.503,0.51,0.22,terrain,53,60
+A46,pre-fire NBR,-0.644,-0.656,tree share,-0.62,0.28,0.24,vegetation,63,56
+A47,slope,0.668,0.654,tree share,0.333,0.45,0.27,terrain,56,49
+A48,northness,-0.509,-0.556,elevation,-0.428,1.46,1.96,terrain,12,8
+A49,elevation,-0.705,-0.666,rainfall (90 days),-0.456,0.46,0.69,terrain,55,28
+A50,elevation,0.849,0.737,temperature (90 days),-0.673,0.55,0.43,terrain,48,38
+A51,tree share,-0.75,-0.716,slope,-0.706,0.31,0.32,vegetation,61,46
+A52,elevation,0.442,0.423,temperature (90 days),-0.336,0.6,1.14,unclear,44,18
+A53,tree share,0.675,0.624,northness,-0.572,0.36,0.39,vegetation,60,41
+A54,northness,-0.589,-0.72,shrub share,-0.458,0.6,0.27,terrain,44,49
+A55,temperature (90 days),-0.681,-0.492,slope,0.566,0.9,0.76,climate / region,31,27
+A56,rainfall (90 days),-0.57,-0.343,shrub share,0.479,1.27,0.94,climate / region,19,22
+A57,pre-fire NBR,0.577,0.62,tree share,0.526,0.74,0.4,vegetation,39,40
+A58,pre-fire NBR,-0.437,-0.343,pre-fire NDVI,-0.407,0.58,0.34,unclear,46,43
+A59,elevation,-0.657,-0.406,temperature (90 days),0.411,1.12,0.67,terrain,21,29
+A60,tree share,0.506,0.561,pre-fire NBR,0.481,1.08,1.22,vegetation,24,14
+A61,elevation,0.654,0.622,cropland share,-0.544,3.51,4.23,terrain,2,2
+A62,northness,-0.465,-0.484,shrub share,-0.293,0.52,0.25,unclear,51,52
+A63,northness,-0.59,-0.61,shrub share,-0.339,0.49,0.24,terrain,54,56

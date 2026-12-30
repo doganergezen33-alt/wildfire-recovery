@@ -1,0 +1,11 @@
+{
+"type": "FeatureCollection",
+"name": "tmpgxe7giiy.partial",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "climate_cell_id": "c2155_r526" }, "geometry": { "type": "Polygon", "coordinates": [ [ [ 35.55, 37.35 ], [ 35.55, 37.45 ], [ 35.45, 37.45 ], [ 35.45, 37.35 ], [ 35.55, 37.35 ] ] ] } },
+{ "type": "Feature", "properties": { "climate_cell_id": "c2156_r526" }, "geometry": { "type": "Polygon", "coordinates": [ [ [ 35.65, 37.35 ], [ 35.65, 37.45 ], [ 35.55, 37.45 ], [ 35.55, 37.35 ], [ 35.65, 37.35 ] ] ] } },
+{ "type": "Feature", "properties": { "climate_cell_id": "c2155_r527" }, "geometry": { "type": "Polygon", "coordinates": [ [ [ 35.55, 37.25 ], [ 35.55, 37.35 ], [ 35.45, 37.35 ], [ 35.45, 37.25 ], [ 35.55, 37.25 ] ] ] } },
+{ "type": "Feature", "properties": { "climate_cell_id": "c2156_r527" }, "geometry": { "type": "Polygon", "coordinates": [ [ [ 35.65, 37.25 ], [ 35.65, 37.35 ], [ 35.55, 37.35 ], [ 35.55, 37.25 ], [ 35.65, 37.25 ] ] ] } }
+]
+}

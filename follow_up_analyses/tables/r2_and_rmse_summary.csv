@@ -1,0 +1,22 @@
+model,h,R2_mean,R2_median,RMSE_mean,RMSE_mean_without_51240
+Dummy (mean),+2y,-1.89,-0.275,0.108,0.101
+Dummy (mean),+4y,-1.361,-0.37,0.107,0.103
+Dummy (mean),May0,-0.817,-0.169,0.089,0.086
+LR | B,+2y,-0.209,0.101,0.075,0.07
+LR | B,+4y,0.182,0.423,0.064,0.061
+LR | B,May0,0.311,0.678,0.052,0.049
+Pre-fire level (f = 1),+2y,-2.714,-2.322,0.141,0.143
+Pre-fire level (f = 1),+4y,-1.534,-0.835,0.113,0.109
+Pre-fire level (f = 1),May0,-12.828,-10.674,0.255,0.26
+RF | B (tuned),+2y,-0.111,0.38,0.07,0.063
+RF | B (tuned),+4y,0.082,0.44,0.066,0.063
+RF | B (tuned),May0,-0.008,0.487,0.059,0.056
+Recovery fraction (fitted f),+2y,-1.702,-0.164,0.106,0.097
+Recovery fraction (fitted f),+4y,-1.999,-0.352,0.115,0.109
+Recovery fraction (fitted f),May0,-2.085,-0.473,0.098,0.093
+XGB | B (tuned),+2y,0.05,0.23,0.066,0.06
+XGB | B (tuned),+4y,0.327,0.463,0.058,0.056
+XGB | B (tuned),May0,0.238,0.704,0.053,0.05
+XGB | C (tuned),+2y,0.161,0.378,0.062,0.058
+XGB | C (tuned),+4y,0.268,0.526,0.06,0.057
+XGB | C (tuned),May0,-0.076,0.482,0.06,0.056

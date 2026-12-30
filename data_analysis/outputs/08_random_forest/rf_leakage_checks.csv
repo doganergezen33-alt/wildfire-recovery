@@ -1,0 +1,6 @@
+check,times_passed
+LOFO: test fire absent from training,180
+each cell predicted exactly once per target,8
+no cell in both train and test,240
+spatial: no 6 km block in train and test,60
+train and test rows disjoint,240

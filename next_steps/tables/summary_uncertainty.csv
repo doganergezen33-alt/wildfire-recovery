@@ -1,0 +1,13 @@
+level,method,target,coverage_mean,coverage_median,width,fires_undercovered_by_10pt
+0.8,adaptive,target_ndvi_may_0,0.797,0.889,0.142,4
+0.8,adaptive,target_ndvi_may_plus_2y,0.859,0.862,0.209,1
+0.8,adaptive,target_ndvi_may_plus_4y,0.824,0.88,0.17,3
+0.8,constant,target_ndvi_may_0,0.762,0.8,0.117,3
+0.8,constant,target_ndvi_may_plus_2y,0.825,0.856,0.17,1
+0.8,constant,target_ndvi_may_plus_4y,0.788,0.846,0.147,3
+0.9,adaptive,target_ndvi_may_0,0.879,0.945,0.19,3
+0.9,adaptive,target_ndvi_may_plus_2y,0.933,0.942,0.28,1
+0.9,adaptive,target_ndvi_may_plus_4y,0.927,0.951,0.232,1
+0.9,constant,target_ndvi_may_0,0.858,0.911,0.159,3
+0.9,constant,target_ndvi_may_plus_2y,0.895,0.926,0.222,1
+0.9,constant,target_ndvi_may_plus_4y,0.892,0.92,0.194,2

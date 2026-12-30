@@ -1,0 +1,18 @@
+check,n_affected,details
+Exact duplicate rows (all columns),0,
+"Duplicate composite key (fire_id, cell_id)",0,
+Duplicate fire_cell_id,0,
+cell_id present in more than one fire (overlapping fires),14,cell_id is only unique within a fire; fire_id is always part of the key
+Identical satellite predictor vectors within a fire,0,
+Cells sharing an identical climate vector (expected: coarse ERA5-Land grid),1593,"distinct climate vectors per fire: 51935=43, 51941=34, 51942=25, 52429=32, 50667=16, 51232=14, 51240=14, 51485=17, 51503=9, 51509=7, 51519=15, 51797=50, 51931=137, 51979=5, 52221=5"
+Duplicate column content,1,prefire_nbr_valid_px == aoi_pixels
+Duplicate column content,1,postfire_early_nbr_valid_px == aoi_pixels
+Duplicate column content,1,postfire_early_nbr_coverage == prefire_nbr_coverage
+Duplicate column content,1,dnbr_valid_px == aoi_pixels
+Duplicate column content,1,dnbr_coverage == prefire_nbr_coverage
+Duplicate column content,1,target_ndvi_may_plus_4y_valid_px == aoi_pixels
+Duplicate column content,1,target_ndvi_may_plus_4y_coverage == prefire_nbr_coverage
+Constant column,1,prefire_nbr_coverage = [1.]
+Constant column,1,postfire_early_nbr_coverage = [1.]
+Constant column,1,dnbr_coverage = [1.]
+Constant column,1,target_ndvi_may_plus_4y_coverage = [1.]

@@ -24,3 +24,4 @@ service_account.json
 
 # Operating system files
 .DS_Store
+follow_up_analyses/work/

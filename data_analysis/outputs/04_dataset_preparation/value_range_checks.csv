@@ -1,0 +1,8 @@
+check,columns_checked,violations
+"NDVI / NBR values within [-1, 1]",7,0
+"dNBR and NDVI drop within [-2, 2]",2,0
+"Coverage fractions within [0, 1]",9,0
+"fraction_inside within [0, 1]",1,0
+"Air temperature within [-20, 50] °C",3,0
+Precipitation >= 0 mm,3,0
+Valid pixels <= aoi_pixels,9,0

@@ -1,0 +1,361 @@
+fire,target,series,morans_I,p_value
+51935,target_ndvi_may_0,target (observed NDVI),0.4194104897021681,0.001
+51935,target_ndvi_may_0,Dummy (mean),0.41941048970216815,0.001
+51935,target_ndvi_may_0,Recovery fraction (fitted f),0.46802750852313735,0.001
+51935,target_ndvi_may_0,LR | A,0.3466944266354573,0.001
+51935,target_ndvi_may_0,LR | C,0.2755743874131382,0.001
+51935,target_ndvi_may_0,RF | B (tuned),0.35432054003150887,0.001
+51935,target_ndvi_may_0,XGB | B (tuned),0.3163565247615132,0.001
+51935,target_ndvi_may_0,XGB | C (tuned),0.32732292266414736,0.001
+51935,target_ndvi_may_plus_2y,target (observed NDVI),0.5185842205086586,0.001
+51935,target_ndvi_may_plus_2y,Dummy (mean),0.5185842205086584,0.001
+51935,target_ndvi_may_plus_2y,Recovery fraction (fitted f),0.5550007681763691,0.001
+51935,target_ndvi_may_plus_2y,LR | A,0.4271657662323508,0.001
+51935,target_ndvi_may_plus_2y,LR | C,0.3438545284734512,0.001
+51935,target_ndvi_may_plus_2y,RF | B (tuned),0.34253301460160607,0.001
+51935,target_ndvi_may_plus_2y,XGB | B (tuned),0.33626367508543464,0.001
+51935,target_ndvi_may_plus_2y,XGB | C (tuned),0.33912311353817454,0.001
+51935,target_ndvi_may_plus_4y,target (observed NDVI),0.697132713246308,0.001
+51935,target_ndvi_may_plus_4y,Dummy (mean),0.6971327132463082,0.001
+51935,target_ndvi_may_plus_4y,Recovery fraction (fitted f),0.6454468419887119,0.001
+51935,target_ndvi_may_plus_4y,LR | A,0.5918741338161577,0.001
+51935,target_ndvi_may_plus_4y,LR | C,0.5106496581351053,0.001
+51935,target_ndvi_may_plus_4y,RF | B (tuned),0.446786549262396,0.001
+51935,target_ndvi_may_plus_4y,XGB | B (tuned),0.510618084219802,0.001
+51935,target_ndvi_may_plus_4y,XGB | C (tuned),0.44271348657886367,0.001
+51941,target_ndvi_may_0,target (observed NDVI),0.5190789244041053,0.001
+51941,target_ndvi_may_0,Dummy (mean),0.5190789244041051,0.001
+51941,target_ndvi_may_0,Recovery fraction (fitted f),0.5266905433690385,0.001
+51941,target_ndvi_may_0,LR | A,0.45216614431353325,0.001
+51941,target_ndvi_may_0,LR | C,0.2907934839280698,0.001
+51941,target_ndvi_may_0,RF | B (tuned),0.3929199167223402,0.001
+51941,target_ndvi_may_0,XGB | B (tuned),0.2349808710256734,0.001
+51941,target_ndvi_may_0,XGB | C (tuned),0.23518346957051303,0.001
+51941,target_ndvi_may_plus_2y,target (observed NDVI),0.37636924508201164,0.001
+51941,target_ndvi_may_plus_2y,Dummy (mean),0.3763692450820115,0.001
+51941,target_ndvi_may_plus_2y,Recovery fraction (fitted f),0.47852635821602907,0.001
+51941,target_ndvi_may_plus_2y,LR | A,0.41281662377182937,0.001
+51941,target_ndvi_may_plus_2y,LR | C,0.4117642698953292,0.001
+51941,target_ndvi_may_plus_2y,RF | B (tuned),0.4692703236900028,0.001
+51941,target_ndvi_may_plus_2y,XGB | B (tuned),0.35897229132591957,0.001
+51941,target_ndvi_may_plus_2y,XGB | C (tuned),0.3558843743698852,0.001
+51941,target_ndvi_may_plus_4y,target (observed NDVI),0.35244958825772404,0.001
+51941,target_ndvi_may_plus_4y,Dummy (mean),0.35244958825772416,0.001
+51941,target_ndvi_may_plus_4y,Recovery fraction (fitted f),0.48917998286257697,0.001
+51941,target_ndvi_may_plus_4y,LR | A,0.4601229311550782,0.001
+51941,target_ndvi_may_plus_4y,LR | C,0.3740522825145698,0.001
+51941,target_ndvi_may_plus_4y,RF | B (tuned),0.4934796362928868,0.001
+51941,target_ndvi_may_plus_4y,XGB | B (tuned),0.4034010107925225,0.001
+51941,target_ndvi_may_plus_4y,XGB | C (tuned),0.33002504816424244,0.001
+51942,target_ndvi_may_0,target (observed NDVI),0.43371397052263905,0.001
+51942,target_ndvi_may_0,Dummy (mean),0.43371397052263894,0.001
+51942,target_ndvi_may_0,Recovery fraction (fitted f),0.3991183795420346,0.001
+51942,target_ndvi_may_0,LR | A,0.450378422557141,0.001
+51942,target_ndvi_may_0,LR | C,0.32191876424396654,0.001
+51942,target_ndvi_may_0,RF | B (tuned),0.41648241883125475,0.001
+51942,target_ndvi_may_0,XGB | B (tuned),0.3002330183547846,0.001
+51942,target_ndvi_may_0,XGB | C (tuned),0.35977151406857844,0.001
+51942,target_ndvi_may_plus_2y,target (observed NDVI),0.35344448774880277,0.001
+51942,target_ndvi_may_plus_2y,Dummy (mean),0.3534444877488028,0.001
+51942,target_ndvi_may_plus_2y,Recovery fraction (fitted f),0.296964137471465,0.001
+51942,target_ndvi_may_plus_2y,LR | A,0.321654057086934,0.001
+51942,target_ndvi_may_plus_2y,LR | C,0.1908115899521727,0.001
+51942,target_ndvi_may_plus_2y,RF | B (tuned),0.2910517127232058,0.001
+51942,target_ndvi_may_plus_2y,XGB | B (tuned),0.22564716100073745,0.001
+51942,target_ndvi_may_plus_2y,XGB | C (tuned),0.27042598204525536,0.001
+51942,target_ndvi_may_plus_4y,target (observed NDVI),0.36156060678505897,0.001
+51942,target_ndvi_may_plus_4y,Dummy (mean),0.3615606067850591,0.001
+51942,target_ndvi_may_plus_4y,Recovery fraction (fitted f),0.23250388815217862,0.001
+51942,target_ndvi_may_plus_4y,LR | A,0.3506799138912758,0.001
+51942,target_ndvi_may_plus_4y,LR | C,0.22838209937256232,0.001
+51942,target_ndvi_may_plus_4y,RF | B (tuned),0.36248421544734594,0.001
+51942,target_ndvi_may_plus_4y,XGB | B (tuned),0.2567092302633149,0.001
+51942,target_ndvi_may_plus_4y,XGB | C (tuned),0.23350074967000004,0.001
+52429,target_ndvi_may_0,target (observed NDVI),0.2502414269986683,0.001
+52429,target_ndvi_may_0,Dummy (mean),0.2502414269986683,0.001
+52429,target_ndvi_may_0,Recovery fraction (fitted f),0.3070687613381823,0.001
+52429,target_ndvi_may_0,LR | A,0.2259970066343266,0.001
+52429,target_ndvi_may_0,LR | C,0.1378895934034659,0.002
+52429,target_ndvi_may_0,RF | B (tuned),0.20711324823371163,0.001
+52429,target_ndvi_may_0,XGB | B (tuned),0.16138305173596795,0.001
+52429,target_ndvi_may_0,XGB | C (tuned),0.21708251297434314,0.001
+52429,target_ndvi_may_plus_2y,target (observed NDVI),0.2903667039024959,0.001
+52429,target_ndvi_may_plus_2y,Dummy (mean),0.29036670390249586,0.001
+52429,target_ndvi_may_plus_2y,Recovery fraction (fitted f),0.23589578739294723,0.001
+52429,target_ndvi_may_plus_2y,LR | A,0.20046586055749938,0.001
+52429,target_ndvi_may_plus_2y,LR | C,0.23089732721962375,0.001
+52429,target_ndvi_may_plus_2y,RF | B (tuned),0.16933089009620142,0.001
+52429,target_ndvi_may_plus_2y,XGB | B (tuned),0.2000242427226133,0.001
+52429,target_ndvi_may_plus_2y,XGB | C (tuned),0.14604002385227843,0.003
+52429,target_ndvi_may_plus_4y,target (observed NDVI),0.5010233946458074,0.001
+52429,target_ndvi_may_plus_4y,Dummy (mean),0.5010233946458074,0.001
+52429,target_ndvi_may_plus_4y,Recovery fraction (fitted f),0.37016456679074716,0.001
+52429,target_ndvi_may_plus_4y,LR | A,0.4109155969247828,0.001
+52429,target_ndvi_may_plus_4y,LR | C,0.5250276398192922,0.001
+52429,target_ndvi_may_plus_4y,RF | B (tuned),0.372280295901358,0.001
+52429,target_ndvi_may_plus_4y,XGB | B (tuned),0.3059740366284291,0.001
+52429,target_ndvi_may_plus_4y,XGB | C (tuned),0.2880877983331003,0.001
+50667,target_ndvi_may_0,target (observed NDVI),0.09346948621586756,0.061
+50667,target_ndvi_may_0,Dummy (mean),0.09346948621586748,0.064
+50667,target_ndvi_may_0,Recovery fraction (fitted f),0.36994367694742947,0.001
+50667,target_ndvi_may_0,LR | A,0.12150172839753638,0.034
+50667,target_ndvi_may_0,LR | C,0.2104207754732784,0.007
+50667,target_ndvi_may_0,RF | B (tuned),0.14092004745956177,0.022
+50667,target_ndvi_may_0,XGB | B (tuned),0.17939969506335227,0.01
+50667,target_ndvi_may_0,XGB | C (tuned),0.1345059381284805,0.023
+50667,target_ndvi_may_plus_2y,target (observed NDVI),0.10229679027331294,0.058
+50667,target_ndvi_may_plus_2y,Dummy (mean),0.10229679027331291,0.061
+50667,target_ndvi_may_plus_2y,Recovery fraction (fitted f),0.3393104287813644,0.001
+50667,target_ndvi_may_plus_2y,LR | A,0.18322834456142043,0.011
+50667,target_ndvi_may_plus_2y,LR | C,0.22331846068849667,0.003
+50667,target_ndvi_may_plus_2y,RF | B (tuned),0.19262812407655172,0.012
+50667,target_ndvi_may_plus_2y,XGB | B (tuned),0.14255209793929424,0.033
+50667,target_ndvi_may_plus_2y,XGB | C (tuned),0.227789597332464,0.001
+50667,target_ndvi_may_plus_4y,target (observed NDVI),0.07798887755800994,0.091
+50667,target_ndvi_may_plus_4y,Dummy (mean),0.0779888775580098,0.084
+50667,target_ndvi_may_plus_4y,Recovery fraction (fitted f),0.2959199611843144,0.001
+50667,target_ndvi_may_plus_4y,LR | A,0.27013879516684564,0.002
+50667,target_ndvi_may_plus_4y,LR | C,0.1908058376619557,0.011
+50667,target_ndvi_may_plus_4y,RF | B (tuned),0.03056408013201712,0.217
+50667,target_ndvi_may_plus_4y,XGB | B (tuned),0.022265150293764944,0.272
+50667,target_ndvi_may_plus_4y,XGB | C (tuned),0.06047170683072383,0.14
+51232,target_ndvi_may_0,target (observed NDVI),0.1084616458967243,0.026
+51232,target_ndvi_may_0,Dummy (mean),0.10846164589672437,0.018
+51232,target_ndvi_may_0,Recovery fraction (fitted f),0.2494922268638998,0.002
+51232,target_ndvi_may_0,LR | A,0.08843592674295707,0.044
+51232,target_ndvi_may_0,LR | C,0.21023441609611335,0.001
+51232,target_ndvi_may_0,RF | B (tuned),0.2876346583658677,0.001
+51232,target_ndvi_may_0,XGB | B (tuned),0.20380475764030112,0.001
+51232,target_ndvi_may_0,XGB | C (tuned),0.24792357250888353,0.001
+51232,target_ndvi_may_plus_2y,target (observed NDVI),0.3205834062464494,0.001
+51232,target_ndvi_may_plus_2y,Dummy (mean),0.32058340624644943,0.001
+51232,target_ndvi_may_plus_2y,Recovery fraction (fitted f),0.1900017465483942,0.001
+51232,target_ndvi_may_plus_2y,LR | A,0.2810166137040396,0.001
+51232,target_ndvi_may_plus_2y,LR | C,0.30296257741113286,0.001
+51232,target_ndvi_may_plus_2y,RF | B (tuned),0.4061039096874474,0.001
+51232,target_ndvi_may_plus_2y,XGB | B (tuned),0.47796099659995206,0.001
+51232,target_ndvi_may_plus_2y,XGB | C (tuned),0.338272875186421,0.001
+51232,target_ndvi_may_plus_4y,target (observed NDVI),0.28992571986915494,0.001
+51232,target_ndvi_may_plus_4y,Dummy (mean),0.289925719869155,0.001
+51232,target_ndvi_may_plus_4y,Recovery fraction (fitted f),0.16939848769304972,0.002
+51232,target_ndvi_may_plus_4y,LR | A,0.2822898923758054,0.001
+51232,target_ndvi_may_plus_4y,LR | C,0.38448721640138644,0.001
+51232,target_ndvi_may_plus_4y,RF | B (tuned),0.38453385183574645,0.001
+51232,target_ndvi_may_plus_4y,XGB | B (tuned),0.4203034419328881,0.001
+51232,target_ndvi_may_plus_4y,XGB | C (tuned),0.26847090970603593,0.001
+51240,target_ndvi_may_0,target (observed NDVI),0.20095878551118443,0.003
+51240,target_ndvi_may_0,Dummy (mean),0.20095878551118443,0.003
+51240,target_ndvi_may_0,Recovery fraction (fitted f),0.11152248604980318,0.029
+51240,target_ndvi_may_0,LR | A,0.14920862813371058,0.007
+51240,target_ndvi_may_0,LR | C,-0.023630361651945254,0.572
+51240,target_ndvi_may_0,RF | B (tuned),0.09427092289437204,0.06
+51240,target_ndvi_may_0,XGB | B (tuned),0.021292940509301073,0.268
+51240,target_ndvi_may_0,XGB | C (tuned),0.030784395247975962,0.247
+51240,target_ndvi_may_plus_2y,target (observed NDVI),0.34750355924181725,0.001
+51240,target_ndvi_may_plus_2y,Dummy (mean),0.34750355924181736,0.001
+51240,target_ndvi_may_plus_2y,Recovery fraction (fitted f),-0.031057017815625466,0.584
+51240,target_ndvi_may_plus_2y,LR | A,0.15606687432292926,0.014
+51240,target_ndvi_may_plus_2y,LR | C,0.15332667852544873,0.011
+51240,target_ndvi_may_plus_2y,RF | B (tuned),0.20693183321436395,0.001
+51240,target_ndvi_may_plus_2y,XGB | B (tuned),0.07222956200404587,0.106
+51240,target_ndvi_may_plus_2y,XGB | C (tuned),0.2224828095670637,0.001
+51240,target_ndvi_may_plus_4y,target (observed NDVI),0.17263232047806532,0.008
+51240,target_ndvi_may_plus_4y,Dummy (mean),0.17263232047806532,0.007
+51240,target_ndvi_may_plus_4y,Recovery fraction (fitted f),-0.004223011838345636,0.414
+51240,target_ndvi_may_plus_4y,LR | A,0.12800168921623825,0.017
+51240,target_ndvi_may_plus_4y,LR | C,0.06686144118663086,0.1
+51240,target_ndvi_may_plus_4y,RF | B (tuned),0.05065382192644339,0.147
+51240,target_ndvi_may_plus_4y,XGB | B (tuned),-0.00538176536455917,0.422
+51240,target_ndvi_may_plus_4y,XGB | C (tuned),-0.07129801701360614,0.814
+51485,target_ndvi_may_0,target (observed NDVI),0.23013815235157464,0.001
+51485,target_ndvi_may_0,Dummy (mean),0.23013815235157473,0.002
+51485,target_ndvi_may_0,Recovery fraction (fitted f),0.0993609757681054,0.052
+51485,target_ndvi_may_0,LR | A,0.1269563902794628,0.032
+51485,target_ndvi_may_0,LR | C,0.2616189736668091,0.001
+51485,target_ndvi_may_0,RF | B (tuned),0.4653792543784533,0.001
+51485,target_ndvi_may_0,XGB | B (tuned),0.31948339986282637,0.001
+51485,target_ndvi_may_0,XGB | C (tuned),0.31131435407951097,0.001
+51485,target_ndvi_may_plus_2y,target (observed NDVI),0.4469085145110584,0.001
+51485,target_ndvi_may_plus_2y,Dummy (mean),0.44690851451105834,0.001
+51485,target_ndvi_may_plus_2y,Recovery fraction (fitted f),0.1019889453398391,0.05
+51485,target_ndvi_may_plus_2y,LR | A,0.12923942513626538,0.032
+51485,target_ndvi_may_plus_2y,LR | C,0.30897802624351667,0.001
+51485,target_ndvi_may_plus_2y,RF | B (tuned),0.5358581290747816,0.001
+51485,target_ndvi_may_plus_2y,XGB | B (tuned),0.5239502185321687,0.001
+51485,target_ndvi_may_plus_2y,XGB | C (tuned),0.40160899286432483,0.001
+51485,target_ndvi_may_plus_4y,target (observed NDVI),0.45358155456366367,0.001
+51485,target_ndvi_may_plus_4y,Dummy (mean),0.4535815545636636,0.001
+51485,target_ndvi_may_plus_4y,Recovery fraction (fitted f),0.26031911916522554,0.001
+51485,target_ndvi_may_plus_4y,LR | A,0.3018858862618244,0.001
+51485,target_ndvi_may_plus_4y,LR | C,0.3964291168682053,0.001
+51485,target_ndvi_may_plus_4y,RF | B (tuned),0.536596142963118,0.001
+51485,target_ndvi_may_plus_4y,XGB | B (tuned),0.46913872123676176,0.001
+51485,target_ndvi_may_plus_4y,XGB | C (tuned),0.3378454346827681,0.001
+51503,target_ndvi_may_0,target (observed NDVI),0.08352214004024999,0.115
+51503,target_ndvi_may_0,Dummy (mean),0.08352214004025,0.109
+51503,target_ndvi_may_0,Recovery fraction (fitted f),0.029519198956211398,0.24
+51503,target_ndvi_may_0,LR | A,0.007379801846727225,0.293
+51503,target_ndvi_may_0,LR | C,-0.08602998791202984,0.72
+51503,target_ndvi_may_0,RF | B (tuned),-0.07874920839584915,0.678
+51503,target_ndvi_may_0,XGB | B (tuned),-0.06324473550914332,0.622
+51503,target_ndvi_may_0,XGB | C (tuned),-0.023448151754869022,0.453
+51503,target_ndvi_may_plus_2y,target (observed NDVI),0.35175553476514304,0.001
+51503,target_ndvi_may_plus_2y,Dummy (mean),0.3517555347651432,0.002
+51503,target_ndvi_may_plus_2y,Recovery fraction (fitted f),0.2866561987003192,0.002
+51503,target_ndvi_may_plus_2y,LR | A,0.35007977165870335,0.002
+51503,target_ndvi_may_plus_2y,LR | C,0.22367013206275962,0.013
+51503,target_ndvi_may_plus_2y,RF | B (tuned),0.24886985814766038,0.006
+51503,target_ndvi_may_plus_2y,XGB | B (tuned),0.1872083007399276,0.026
+51503,target_ndvi_may_plus_2y,XGB | C (tuned),0.28827366173908914,0.002
+51503,target_ndvi_may_plus_4y,target (observed NDVI),0.19371752671788436,0.016
+51503,target_ndvi_may_plus_4y,Dummy (mean),0.19371752671788417,0.022
+51503,target_ndvi_may_plus_4y,Recovery fraction (fitted f),0.1909642022486457,0.023
+51503,target_ndvi_may_plus_4y,LR | A,0.2953471102001445,0.002
+51503,target_ndvi_may_plus_4y,LR | C,0.1251955293213681,0.044
+51503,target_ndvi_may_plus_4y,RF | B (tuned),0.10366765053243343,0.073
+51503,target_ndvi_may_plus_4y,XGB | B (tuned),-0.014800117461358299,0.386
+51503,target_ndvi_may_plus_4y,XGB | C (tuned),0.14164718132237272,0.034
+51509,target_ndvi_may_0,target (observed NDVI),0.2888860899025044,0.005
+51509,target_ndvi_may_0,Dummy (mean),0.28888608990250436,0.002
+51509,target_ndvi_may_0,Recovery fraction (fitted f),0.280632983491927,0.002
+51509,target_ndvi_may_0,LR | A,0.23285487676209454,0.012
+51509,target_ndvi_may_0,LR | C,0.21674398502074935,0.011
+51509,target_ndvi_may_0,RF | B (tuned),0.2924663827077248,0.006
+51509,target_ndvi_may_0,XGB | B (tuned),0.3066124587429433,0.002
+51509,target_ndvi_may_0,XGB | C (tuned),0.3053108110816744,0.003
+51509,target_ndvi_may_plus_2y,target (observed NDVI),0.3144808948545014,0.004
+51509,target_ndvi_may_plus_2y,Dummy (mean),0.31448089485450137,0.003
+51509,target_ndvi_may_plus_2y,Recovery fraction (fitted f),0.31649761442239566,0.003
+51509,target_ndvi_may_plus_2y,LR | A,0.35135174316828904,0.002
+51509,target_ndvi_may_plus_2y,LR | C,0.27718627537836754,0.002
+51509,target_ndvi_may_plus_2y,RF | B (tuned),0.25943991526565585,0.003
+51509,target_ndvi_may_plus_2y,XGB | B (tuned),0.21724911937915412,0.01
+51509,target_ndvi_may_plus_2y,XGB | C (tuned),0.09145803809548607,0.098
+51509,target_ndvi_may_plus_4y,target (observed NDVI),0.2901304756270461,0.002
+51509,target_ndvi_may_plus_4y,Dummy (mean),0.29013047562704586,0.005
+51509,target_ndvi_may_plus_4y,Recovery fraction (fitted f),0.3758234771123303,0.001
+51509,target_ndvi_may_plus_4y,LR | A,0.390058659057553,0.001
+51509,target_ndvi_may_plus_4y,LR | C,0.3835234727153062,0.002
+51509,target_ndvi_may_plus_4y,RF | B (tuned),0.2537808789510678,0.01
+51509,target_ndvi_may_plus_4y,XGB | B (tuned),0.35398286210774527,0.001
+51509,target_ndvi_may_plus_4y,XGB | C (tuned),0.21736062282596144,0.016
+51519,target_ndvi_may_0,target (observed NDVI),0.12196953753522266,0.049
+51519,target_ndvi_may_0,Dummy (mean),0.12196953753522259,0.043
+51519,target_ndvi_may_0,Recovery fraction (fitted f),0.08438240852846961,0.094
+51519,target_ndvi_may_0,LR | A,0.1385898898576306,0.039
+51519,target_ndvi_may_0,LR | C,0.13075844472782147,0.044
+51519,target_ndvi_may_0,RF | B (tuned),0.150498141820067,0.036
+51519,target_ndvi_may_0,XGB | B (tuned),0.21528474942857126,0.004
+51519,target_ndvi_may_0,XGB | C (tuned),0.269077398407627,0.004
+51519,target_ndvi_may_plus_2y,target (observed NDVI),0.17882256473248603,0.016
+51519,target_ndvi_may_plus_2y,Dummy (mean),0.17882256473248595,0.007
+51519,target_ndvi_may_plus_2y,Recovery fraction (fitted f),-0.02166170549693078,0.464
+51519,target_ndvi_may_plus_2y,LR | A,0.15074395794992557,0.036
+51519,target_ndvi_may_plus_2y,LR | C,0.07034768017800094,0.112
+51519,target_ndvi_may_plus_2y,RF | B (tuned),0.23718384328296804,0.002
+51519,target_ndvi_may_plus_2y,XGB | B (tuned),0.06149872770401714,0.121
+51519,target_ndvi_may_plus_2y,XGB | C (tuned),0.04961520350185871,0.174
+51519,target_ndvi_may_plus_4y,target (observed NDVI),0.10566904058526819,0.055
+51519,target_ndvi_may_plus_4y,Dummy (mean),0.10566904058526826,0.063
+51519,target_ndvi_may_plus_4y,Recovery fraction (fitted f),0.02147149387512862,0.26
+51519,target_ndvi_may_plus_4y,LR | A,0.11301726723041772,0.057
+51519,target_ndvi_may_plus_4y,LR | C,0.020208677568053033,0.264
+51519,target_ndvi_may_plus_4y,RF | B (tuned),0.07989395595147517,0.123
+51519,target_ndvi_may_plus_4y,XGB | B (tuned),0.1677788406578268,0.015
+51519,target_ndvi_may_plus_4y,XGB | C (tuned),0.03187558467138468,0.237
+51797,target_ndvi_may_0,target (observed NDVI),0.21812589981378744,0.001
+51797,target_ndvi_may_0,Dummy (mean),0.21812589981378747,0.001
+51797,target_ndvi_may_0,Recovery fraction (fitted f),0.4121817661417086,0.001
+51797,target_ndvi_may_0,LR | A,0.357882480922425,0.001
+51797,target_ndvi_may_0,LR | C,0.3105691989890877,0.001
+51797,target_ndvi_may_0,RF | B (tuned),0.2719285310954936,0.001
+51797,target_ndvi_may_0,XGB | B (tuned),0.2532966615129166,0.001
+51797,target_ndvi_may_0,XGB | C (tuned),0.28443890296038327,0.001
+51797,target_ndvi_may_plus_2y,target (observed NDVI),0.5755864732752636,0.001
+51797,target_ndvi_may_plus_2y,Dummy (mean),0.5755864732752637,0.001
+51797,target_ndvi_may_plus_2y,Recovery fraction (fitted f),0.4583564150878102,0.001
+51797,target_ndvi_may_plus_2y,LR | A,0.4394357288520313,0.001
+51797,target_ndvi_may_plus_2y,LR | C,0.2665271835739613,0.001
+51797,target_ndvi_may_plus_2y,RF | B (tuned),0.41146036992658247,0.001
+51797,target_ndvi_may_plus_2y,XGB | B (tuned),0.33130012763996514,0.001
+51797,target_ndvi_may_plus_2y,XGB | C (tuned),0.24979828942797377,0.001
+51797,target_ndvi_may_plus_4y,target (observed NDVI),0.6390198696174331,0.001
+51797,target_ndvi_may_plus_4y,Dummy (mean),0.6390198696174332,0.001
+51797,target_ndvi_may_plus_4y,Recovery fraction (fitted f),0.42452372232155144,0.001
+51797,target_ndvi_may_plus_4y,LR | A,0.4971313219441983,0.001
+51797,target_ndvi_may_plus_4y,LR | C,0.3116623766889833,0.001
+51797,target_ndvi_may_plus_4y,RF | B (tuned),0.40637857255373855,0.001
+51797,target_ndvi_may_plus_4y,XGB | B (tuned),0.3044785766105894,0.001
+51797,target_ndvi_may_plus_4y,XGB | C (tuned),0.2867150733298515,0.001
+51931,target_ndvi_may_0,target (observed NDVI),0.3163436963475727,0.001
+51931,target_ndvi_may_0,Dummy (mean),0.31634369634757264,0.001
+51931,target_ndvi_may_0,Recovery fraction (fitted f),0.577550952272384,0.001
+51931,target_ndvi_may_0,LR | A,0.4321575295039836,0.001
+51931,target_ndvi_may_0,LR | C,0.29956893239635457,0.001
+51931,target_ndvi_may_0,RF | B (tuned),0.33022271337822595,0.001
+51931,target_ndvi_may_0,XGB | B (tuned),0.34657791168218677,0.001
+51931,target_ndvi_may_0,XGB | C (tuned),0.3599371291955827,0.001
+51931,target_ndvi_may_plus_2y,target (observed NDVI),0.5730538375959505,0.001
+51931,target_ndvi_may_plus_2y,Dummy (mean),0.5730538375959505,0.001
+51931,target_ndvi_may_plus_2y,Recovery fraction (fitted f),0.573060463107328,0.001
+51931,target_ndvi_may_plus_2y,LR | A,0.5085471206628942,0.001
+51931,target_ndvi_may_plus_2y,LR | C,0.5404962462313675,0.001
+51931,target_ndvi_may_plus_2y,RF | B (tuned),0.5341456931417554,0.001
+51931,target_ndvi_may_plus_2y,XGB | B (tuned),0.45643979972676324,0.001
+51931,target_ndvi_may_plus_2y,XGB | C (tuned),0.47400120258922673,0.001
+51931,target_ndvi_may_plus_4y,target (observed NDVI),0.5743644014030092,0.001
+51931,target_ndvi_may_plus_4y,Dummy (mean),0.5743644014030093,0.001
+51931,target_ndvi_may_plus_4y,Recovery fraction (fitted f),0.5680531282541872,0.001
+51931,target_ndvi_may_plus_4y,LR | A,0.46408936222615244,0.001
+51931,target_ndvi_may_plus_4y,LR | C,0.5298244996336958,0.001
+51931,target_ndvi_may_plus_4y,RF | B (tuned),0.4132576238015277,0.001
+51931,target_ndvi_may_plus_4y,XGB | B (tuned),0.35933403760888627,0.001
+51931,target_ndvi_may_plus_4y,XGB | C (tuned),0.45222212025858455,0.001
+51979,target_ndvi_may_0,target (observed NDVI),0.10754330704182571,0.068
+51979,target_ndvi_may_0,Dummy (mean),0.10754330704182566,0.077
+51979,target_ndvi_may_0,Recovery fraction (fitted f),0.2953829235262426,0.005
+51979,target_ndvi_may_0,LR | A,0.21427974071266345,0.01
+51979,target_ndvi_may_0,LR | C,-0.013125151608036347,0.354
+51979,target_ndvi_may_0,RF | B (tuned),0.06030090468796703,0.135
+51979,target_ndvi_may_0,XGB | B (tuned),0.02493124040852935,0.209
+51979,target_ndvi_may_0,XGB | C (tuned),0.11357444118712963,0.054
+51979,target_ndvi_may_plus_2y,target (observed NDVI),0.12615159414656088,0.064
+51979,target_ndvi_may_plus_2y,Dummy (mean),0.1261515941465609,0.054
+51979,target_ndvi_may_plus_2y,Recovery fraction (fitted f),0.3113347045079419,0.002
+51979,target_ndvi_may_plus_2y,LR | A,0.2594125061165086,0.008
+51979,target_ndvi_may_plus_2y,LR | C,0.09684723744000746,0.057
+51979,target_ndvi_may_plus_2y,RF | B (tuned),0.14013814617801112,0.046
+51979,target_ndvi_may_plus_2y,XGB | B (tuned),0.1162243861577917,0.045
+51979,target_ndvi_may_plus_2y,XGB | C (tuned),0.17902995376425992,0.026
+51979,target_ndvi_may_plus_4y,target (observed NDVI),0.20588234512516035,0.021
+51979,target_ndvi_may_plus_4y,Dummy (mean),0.20588234512516052,0.022
+51979,target_ndvi_may_plus_4y,Recovery fraction (fitted f),0.3449743960846711,0.002
+51979,target_ndvi_may_plus_4y,LR | A,0.3196614403741942,0.006
+51979,target_ndvi_may_plus_4y,LR | C,0.09897523589855765,0.079
+51979,target_ndvi_may_plus_4y,RF | B (tuned),0.1330823187420326,0.054
+51979,target_ndvi_may_plus_4y,XGB | B (tuned),0.08578303936788441,0.103
+51979,target_ndvi_may_plus_4y,XGB | C (tuned),0.1264965458391324,0.058
+52221,target_ndvi_may_0,target (observed NDVI),0.1761049054713744,0.031
+52221,target_ndvi_may_0,Dummy (mean),0.17610490547137428,0.048
+52221,target_ndvi_may_0,Recovery fraction (fitted f),0.02176003744753017,0.24
+52221,target_ndvi_may_0,LR | A,0.16543889409961635,0.035
+52221,target_ndvi_may_0,LR | C,0.20679740301843896,0.028
+52221,target_ndvi_may_0,RF | B (tuned),0.19288053450164552,0.037
+52221,target_ndvi_may_0,XGB | B (tuned),0.17811590261000754,0.041
+52221,target_ndvi_may_0,XGB | C (tuned),0.05279834243146463,0.164
+52221,target_ndvi_may_plus_2y,target (observed NDVI),0.19631457033943006,0.018
+52221,target_ndvi_may_plus_2y,Dummy (mean),0.19631457033943023,0.02
+52221,target_ndvi_may_plus_2y,Recovery fraction (fitted f),0.1336114271191568,0.032
+52221,target_ndvi_may_plus_2y,LR | A,0.20874865869094159,0.022
+52221,target_ndvi_may_plus_2y,LR | C,0.14284487597200946,0.05
+52221,target_ndvi_may_plus_2y,RF | B (tuned),0.026888195969464936,0.193
+52221,target_ndvi_may_plus_2y,XGB | B (tuned),0.005614036913686237,0.267
+52221,target_ndvi_may_plus_2y,XGB | C (tuned),0.01594267717544618,0.216
+52221,target_ndvi_may_plus_4y,target (observed NDVI),0.04103626984416481,0.197
+52221,target_ndvi_may_plus_4y,Dummy (mean),0.04103626984416353,0.174
+52221,target_ndvi_may_plus_4y,Recovery fraction (fitted f),0.035863502872013356,0.157
+52221,target_ndvi_may_plus_4y,LR | A,-0.06053449846928979,0.471
+52221,target_ndvi_may_plus_4y,LR | C,0.11069217008256259,0.072
+52221,target_ndvi_may_plus_4y,RF | B (tuned),0.07945429279077731,0.136
+52221,target_ndvi_may_plus_4y,XGB | B (tuned),0.05587674625379233,0.141
+52221,target_ndvi_may_plus_4y,XGB | C (tuned),0.1408820401718646,0.053

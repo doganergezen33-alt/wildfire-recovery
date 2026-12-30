@@ -1,0 +1,15 @@
+variable,label,R2_leave_one_fire_out
+prefire_ndvi,pre-fire NDVI,0.9148102290857494
+prefire_nbr,pre-fire NBR,0.931057203079701
+temp_C_before_90d,temperature (90 days),0.43142421352973725
+rain_mm_before_90d,rainfall (90 days),0.42482746718606534
+elev_m,elevation,0.9659431901343345
+slope_deg,slope,0.9787605658101379
+northness,northness,0.9716342086996784
+tree,tree share,0.7892408686509206
+shrub,shrub share,0.4931664970325932
+grass,grassland share,0.5194777970610032
+crop,cropland share,0.7188313257475599
+bare,bare/rock share,0.3557524060536841
+lat,latitude,0.6514932188612419
+lon,longitude,0.6752341725019431

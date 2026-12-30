@@ -1,0 +1,5 @@
+model,A target_ndvi_may_0,A+H target_ndvi_may_0,fires better target_ndvi_may_0,A target_ndvi_may_plus_2y,A+H target_ndvi_may_plus_2y,fires better target_ndvi_may_plus_2y,A target_ndvi_may_plus_4y,A+H target_ndvi_may_plus_4y,fires better target_ndvi_may_plus_4y,B target_ndvi_may_0,B+H target_ndvi_may_0,B target_ndvi_may_plus_2y,B+H target_ndvi_may_plus_2y,B target_ndvi_may_plus_4y,B+H target_ndvi_may_plus_4y
+LR | A+H vs A,0.076,0.078,5,0.08,0.081,7,0.088,0.087,9,,,,,,
+LR | B+H vs B,,,9,,,11,,,10,0.052,0.051,0.075,0.073,0.064,0.064
+XGB | A+H vs A,0.078,0.076,9,0.084,0.081,9,0.089,0.087,10,,,,,,
+XGB | B+H vs B,,,7,,,8,,,8,0.054,0.054,0.066,0.066,0.059,0.06
